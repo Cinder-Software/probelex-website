@@ -18,6 +18,10 @@ Belgelerin dizini. Her belge burada bir kez listelenir; belgeler birbirine göre
 
 - [ADR 0001 — Statik export ve GitHub Pages](adr/0001-statik-export-github-pages.md): barındırma ve derleme kararı.
 
+## Yasal (`legal/`)
+
+- [Yasal metinler (taslak)](legal/yasal-metinler-taslak.md): dört yasal sayfanın metni ve avukata sorular.
+
 ## Rehberler (`guides/`)
 
 - [Yayın rehberi](guides/deploy-guide.md): GitHub Pages ayarı, özel alan adı ve DNS.
