@@ -180,7 +180,7 @@ test("iletişim bağlantısı yalnızca gerçek e-postayla üretilir", () => {
   - Ne yapıyoruz: "Probelex, hata payı düşük işler için yazılım geliştirir. Ürünümüz Docura, avukatların dosya, belge ve içtihat
     çalışmasını tek yerde toplar."
   - Son söz kullanıcıda: "Yazılım hazırlar, önerir ve eksikleri gösterir. Kararı kullanan kişi verir."
-  - Veri titizlik ister: "Hangi verinin neden işlendiğini açıkça yazar, gerekmeyeni istemeyiz."
+  - Veri titizlik ister: "Hangi verinin neden işlendiğini açıkça yazarız, gerekmeyeni istemeyiz."
   - Son satırda Şirket Bilgileri bağlantısı.
 - [x] **Adım 4:** İletişim: başlık "Bize yazın", e-posta ve adres. `isFilled(company.email)` değilse e-posta düz metin görünür.
 - [ ] **Adım 5:** Lint, derleme, test (PASS), `seo-reviewer`. Commit: `feat: hakkımızda ve iletişim sayfaları`.
