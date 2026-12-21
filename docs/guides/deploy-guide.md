@@ -4,7 +4,8 @@
 
 1. GitHub → repo → Settings → Pages → Source: **GitHub Actions**.
 2. Settings → Secrets and variables → Actions → Variables: `SITE_URL` = `https://probelex.com` (kesin alan adı).
-3. `main`'e push; Actions → Pages iş akışı bitince adres Settings → Pages'te görünür.
+3. `npm run check:publish`: şirket bilgisi veya yasal metin eksikse alanları listeler; yayın iş akışı bu durumda durur.
+4. `main`'e push; Actions → Pages iş akışı bitince adres Settings → Pages'te görünür.
 
 ## Özel alan adı
 

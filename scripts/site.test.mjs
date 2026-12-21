@@ -1,9 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
 
 export const page = (path) => readFileSync(`out${path}index.html`, "utf8");
-const pages = ["/", "/about/", "/contact/"]; // her sayfa görevi kendi rotasını ekler
+const legalPages = ["/privacy/", "/cookies/", "/terms/", "/company-information/"];
+const pages = ["/", "/about/", "/contact/", ...legalPages]; // her sayfa görevi kendi rotasını ekler
 
 for (const path of pages) {
   test(`${path} temel SEO etiketleri`, () => {
@@ -20,8 +24,9 @@ for (const path of pages) {
 
 test("çerçeve bağlantıları", () => {
   const html = page("/");
+  const base = process.env.PAGES_BASE_PATH ?? ""; // Alan adı bağlanana kadar yayında /probelex-website olur.
   for (const href of ["/#products", "/about/", "/contact/", "/privacy/", "/cookies/", "/terms/", "/company-information/"])
-    assert.ok(html.includes(`href="${href}"`), href);
+    assert.ok(html.includes(`href="${base}${href}"`), href);
   assert.ok(html.includes('href="#content"'));
 });
 test("404 ana sayfaya döndürür", () => {
@@ -46,4 +51,27 @@ test("iletişim bağlantısı yalnızca gerçek e-postayla üretilir", () => {
   const html = page("/contact/");
   assert.ok(!html.includes("mailto:["));
   if (!email.startsWith("[")) assert.ok(html.includes(`href="mailto:${email}"`));
+});
+
+test("yasal metinlerde çözülmemiş yer tutucu yok", () => {
+  for (const path of legalPages)
+    assert.doesNotMatch(page(path).replace(/<script.*?<\/script>/gs, ""), /\{[a-zA-Z]+\}/, path);
+});
+test("site çerez ve yerel depolama kullanmaz", () => {
+  for (const path of pages) assert.doesNotMatch(page(path), /document\.cookie|googletagmanager|google-analytics/);
+});
+
+test("yayın kilidi eksik şirket ve yasal bilgide durur", (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "check-publish-"));
+  t.after(() => rmSync(dir, { recursive: true }));
+  mkdirSync(join(dir, "content/tr"), { recursive: true });
+  const check = (company, legal) => {
+    writeFileSync(join(dir, "content/tr/company.json"), JSON.stringify(company));
+    writeFileSync(join(dir, "content/tr/legal.json"), JSON.stringify(legal));
+    return spawnSync(process.execPath, [resolve("scripts/check-publish.mjs")], { cwd: dir, encoding: "utf8" });
+  };
+  assert.equal(check({ email: "a@example.com", docuraUrl: "[DOLDURULACAK]" }, { terms: {} }).status, 0);
+  const missing = check({ email: "[DOLDURULACAK]" }, { terms: { sections: [{ blocks: ["süre [ÖNERİ: 2 yıl]"] }] } });
+  assert.equal(missing.status, 1);
+  assert.match(missing.stderr, /company\.json: email\n.*legal\.json: terms\.sections\.0\.blocks\.0/);
 });

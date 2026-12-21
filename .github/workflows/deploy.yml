@@ -27,12 +27,16 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - run: npm ci
+      - run: npm run check:publish
       - run: npm run lint
       - run: npm run build
         env:
           # Özel alan adı bağlıyken boş gelir; bağlı değilken /probelex-website olur.
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
+      - run: npm test
+        env:
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
