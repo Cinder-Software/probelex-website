@@ -9,6 +9,7 @@ Belgelerin dizini. Her belge burada bir kez listelenir; belgeler birbirine göre
 ## Plan (`plan/`)
 
 - [Site planı](plan/site-plani.md): amaç, kitle, sayfa haritası, bölümler ve kararlar.
+- [Uygulama planı](plan/uygulama-plani.md): site planını kodlama görevleri.
 
 ## Marka (`brand/`)
 
