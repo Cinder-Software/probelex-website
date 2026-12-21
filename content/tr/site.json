@@ -1,10 +1,10 @@
 {
   "name": "Probelex",
-  "title": "Probelex — Hukukçular için yazılım",
-  "description": "Probelex, avukatlar ve barolar için yazılım geliştirir.",
+  "title": "Probelex | Titiz işler için yazılım",
+  "description": "Probelex, Docura'yı geliştiren yazılım şirketidir.",
   "logoLabel": "Probelex",
   "home": {
-    "heading": "Hukukçular için yazılım",
-    "lead": "Probelex, avukatlar ve barolar için yazılım geliştirir."
+    "heading": "Titiz işler için yazılım",
+    "lead": "Probelex, Docura'yı geliştiren yazılım şirketidir."
   }
 }

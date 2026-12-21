@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono, Lora, Outfit } from "next/font/google";
-import { SITE_URL, site } from "@/lib/site";
+import { SITE_URL, pageMetadata, site } from "@/lib/site";
 import "./globals.css";
 
 const outfit = Outfit({ variable: "--font-outfit", subsets: ["latin", "latin-ext"], weight: ["400", "600"] });
@@ -8,11 +8,9 @@ const lora = Lora({ variable: "--font-lora", subsets: ["latin", "latin-ext"], we
 const jetbrainsMono = JetBrains_Mono({ variable: "--font-jetbrains-mono", subsets: ["latin", "latin-ext"], weight: ["500"] });
 
 export const metadata: Metadata = {
+  ...pageMetadata("/", site),
   metadataBase: new URL(SITE_URL),
   title: { default: site.title, template: `%s | ${site.name}` },
-  description: site.description,
-  alternates: { canonical: "/" },
-  openGraph: { type: "website", locale: "tr_TR", siteName: site.name, url: "/", title: site.title, description: site.description },
   twitter: { card: "summary_large_image" },
 };
 
