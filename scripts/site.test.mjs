@@ -29,3 +29,14 @@ test("404 ana sayfaya döndürür", () => {
   assert.ok(html.includes("Sayfa bulunamadı"));
   assert.ok(html.includes("Ana Sayfaya Dön"));
 });
+test("ana sayfa içeriği", () => {
+  const html = page("/");
+  const text = html.replace(/<svg.*?<\/svg>/gs, "").replace(/<[^>]+>/g, "");
+  assert.ok(text.includes("Titiz işler için yazılım"));
+  assert.ok(text.includes("Son söz sizde."));
+  assert.ok(html.includes('id="products"'));
+  assert.ok(!text.includes("Hukukçular için yazılım"));
+  const { docuraUrl } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
+  if (docuraUrl.startsWith("[")) assert.ok(text.includes("Yakında"));
+  else assert.ok(html.includes(`href="${docuraUrl}"`));
+});

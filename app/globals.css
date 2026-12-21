@@ -14,9 +14,20 @@
   --font-serif: var(--font-lora);
   --font-mono: var(--font-jetbrains-mono);
   --radius-brand: 6px;
+  --shadow-sheet: 0 24px 60px -20px rgb(14 26 43 / 0.28);
+  --text-hero: 5.75rem;
+  --text-hero--line-height: 6.5rem;
+  --text-hero--letter-spacing: -0.02em;
+  --text-hero-sm: 2.875rem;
+  --text-hero-sm--line-height: 3.375rem;
+  --text-hero-sm--letter-spacing: -0.02em;
   --text-h1: clamp(2.25rem, 10vw, 3.5rem);
   --text-h1--line-height: 1.0714;
   --text-h1--letter-spacing: -0.01em;
+  --text-h2: 2.25rem;
+  --text-h2--line-height: 2.75rem;
+  --text-h3: 1.5rem;
+  --text-h3--line-height: 2rem;
   --text-body: 1.0625rem;
   --text-body--line-height: 1.75rem;
   --text-small: 0.875rem;
@@ -47,4 +58,22 @@ body {
 ::selection {
   background: var(--color-red-pen);
   color: #ffffff;
+}
+
+/* Kalem izi bir kez çizilir. Kesik çizgi yalnızca animasyon sürerken var; bitince ya da hareket kapalıyken iz tam görünür. */
+@media (prefers-reduced-motion: no-preference) {
+  .pen-draw path {
+    animation: pen-draw 0.9s 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+}
+
+@keyframes pen-draw {
+  from {
+    stroke-dasharray: 1 2;
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dasharray: 1 2;
+    stroke-dashoffset: 0;
+  }
 }

@@ -51,3 +51,13 @@ Metin için alt sınır 4.5:1.
 | Veri | 13/20 | JetBrains Mono 500 |
 
 Köşe yarıçapı: 6 px.
+
+## İstisnalar
+
+- Büyük başlık: yalnızca ana sayfa girişinde Lora 600, 92/104, -0.02em; 860 px altında 46/54 (`text-hero`,
+  `text-hero-sm`).
+- Kalem izi: Kırmızı kalem, bir sözcüğün altını çizen ya da onu daire içine alan el çizimi iz olarak kullanılabilir
+  (`components/pen-mark.tsx`). Mürekkep zeminde `red-pen-on-ink` olur. İz yalnızca süstür, anlam taşımaz; ekran
+  okuyucudan gizlenir.
+- Çizim animasyonu yalnızca ana sayfa girişinde, bir kez, 0,9 saniye oynar. `prefers-reduced-motion` açıksa iz çizilmiş
+  halde durur.

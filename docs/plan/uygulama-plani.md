@@ -133,7 +133,7 @@ test("404 ana sayfaya döndürür", () => {
 **Üretir:** `PenMark({ variant, children }: { variant: "underline" | "circle"; children: ReactNode })` — metnin üstüne
 `aria-hidden` SVG çizer.
 
-- [ ] **Adım 1:** Başarısız test:
+- [x] **Adım 1:** Başarısız test:
 
 ```js
 test("ana sayfa içeriği", () => {
@@ -149,13 +149,13 @@ test("ana sayfa içeriği", () => {
 });
 ```
 
-- [ ] **Adım 2:** Derle ve testi çalıştır. Beklenen: FAIL.
-- [ ] **Adım 3:** Onaylanan taslağa göre üç bölümü yaz: giriş (Lora 600, 92/104; 860 px altında 46/54), `fog` zeminde Docura ve sağa
+- [x] **Adım 2:** Derle ve testi çalıştır. Beklenen: FAIL.
+- [x] **Adım 3:** Onaylanan taslağa göre üç bölümü yaz: giriş (Lora 600, 92/104; 860 px altında 46/54), `fog` zeminde Docura ve sağa
   taşan kurgu dilekçe sayfası, `ink` zeminde kapanış. Dilekçe `<figure>` olur; `figcaption` "Kurgu örnek" der.
-- [ ] **Adım 4:** Kalem izi yalnızca girişte bir kez çizilir (0,9 sn, CSS `stroke-dashoffset`). Animasyon
+- [x] **Adım 4:** Kalem izi yalnızca girişte bir kez çizilir (0,9 sn, CSS `stroke-dashoffset`). Animasyon
   `@media (prefers-reduced-motion: no-preference)` içindedir; dışında iz çizilmiş halde durur.
-- [ ] **Adım 5:** Marka rehberine istisnaları ekle: büyük başlık boyutu ve kalem izi. Kabartma istisnası Görev 6'dadır.
-- [ ] **Adım 6:** Lint, derleme, test. Beklenen: PASS. 360, 768 ve 1440 px ekran görüntülerinde yatay taşma olmadığına bak.
+- [x] **Adım 5:** Marka rehberine istisnaları ekle: büyük başlık boyutu ve kalem izi. Kabartma istisnası Görev 6'dadır.
+- [x] **Adım 6:** Lint, derleme, test. Beklenen: PASS. 360, 768 ve 1440 px ekran görüntülerinde yatay taşma olmadığına bak.
 - [ ] **Adım 7:** `impeccable` detect ve `seo-reviewer`; bulguları düzelt. Commit: `feat: ana sayfa`.
 
 ### Görev 4: Hakkımızda ve İletişim

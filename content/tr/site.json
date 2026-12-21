@@ -42,8 +42,35 @@
     ]
   },
   "home": {
-    "heading": "Titiz işler için yazılım",
-    "lead": "Probelex, Docura'yı geliştiren yazılım şirketidir."
+    "hero": {
+      "headingMarked": "Titiz",
+      "headingRest": "işler",
+      "headingSecondLine": "için yazılım",
+      "lead": "Probelex, Docura'yı geliştiren yazılım şirketidir."
+    },
+    "docura": {
+      "heading": "Docura",
+      "lead": "Avukatlar için dosya yönetimi, belge üretimi, belge analizi ve içtihat araştırması tek yerde.",
+      "action": "Docura'yı inceleyin",
+      "soon": "Yakında",
+      "document": {
+        "caption": "Kurgu örnek",
+        "title": "Dava dilekçesi",
+        "defendantLabel": "Davalı:",
+        "defendant": "[DOLDURULACAK]",
+        "subjectLabel": "Konu:",
+        "subject": "Hizmet bedeli alacağının tahsili istemidir.",
+        "body": "Taraflar arasındaki hizmet sözleşmesi uyarınca müvekkil, üstlendiği işi eksiksiz yerine getirmiş; davalı ise bedeli ödememiştir.",
+        "groundsLabel": "Hukuki nedenler:",
+        "grounds": "[KONTROL EDİLMELİ]"
+      }
+    },
+    "closing": {
+      "heading": "Son söz",
+      "headingMarked": "sizde.",
+      "lead": "Sorularınız ve iş birliği için",
+      "action": "bize yazın"
+    }
   },
   "notFound": {
     "heading": "Sayfa bulunamadı",
