@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PageTransition } from "@/components/page-transition";
 import { company, fillCompany, isFilled } from "@/lib/site";
 
 type LegalBlock = string | { list: string[] } | { table: { head: string[]; rows: string[][] } };
@@ -51,7 +52,7 @@ function Block({ block, label }: { block: LegalBlock; label: string }) {
   const stacked = block.table.head.length > 2;
   return (
     // Klavyeyle de kaydırılabilsin diye kutu odak alır.
-    <div role="region" aria-label={label} tabIndex={0} className="overflow-x-auto">
+    <div role="region" aria-label={label} tabIndex={0} className="slim-scrollbar overflow-x-auto">
       <table role="table" className={`w-full text-left wrap-break-word ${stacked ? "max-sm:block" : ""}`}>
         <thead role="rowgroup" className={stacked ? "max-sm:sr-only" : undefined}>
           <tr role="row" className="border-b border-ink">
@@ -88,19 +89,21 @@ function Block({ block, label }: { block: LegalBlock; label: string }) {
 
 export function LegalPage({ doc }: { doc: LegalDoc }) {
   return (
-    <main id="content" className="shell flex-1 pb-20 pt-12 min-[860px]:pb-30 min-[860px]:pt-22">
-      <h1 className="max-w-[16em] font-serif text-h1 font-semibold">{doc.heading}</h1>
-      {doc.effectiveDate && <p className="mt-6 text-small text-lead">{doc.effectiveDate}</p>}
-      <div className="mt-14 max-w-[44em] space-y-12 wrap-anywhere">
-        {doc.sections.map(({ heading, blocks }, index) => (
-          <section key={index} className="space-y-4">
-            {heading && <h2 className="font-serif text-h3 font-semibold">{heading}</h2>}
-            {blocks.map((block, index) => (
-              <Block key={index} block={block} label={heading ?? doc.heading} />
-            ))}
-          </section>
-        ))}
-      </div>
-    </main>
+    <PageTransition>
+      <main id="content" className="shell flex-1 pb-20 pt-12 min-[860px]:pb-30 min-[860px]:pt-22">
+        <h1 className="max-w-[16em] font-serif text-h1 font-semibold">{doc.heading}</h1>
+        {doc.effectiveDate && <p className="mt-6 text-small text-lead">{doc.effectiveDate}</p>}
+        <div className="mt-14 max-w-[44em] space-y-12 wrap-anywhere">
+          {doc.sections.map(({ heading, blocks }, index) => (
+            <section key={index} className="space-y-4">
+              {heading && <h2 className="font-serif text-h3 font-semibold">{heading}</h2>}
+              {blocks.map((block, index) => (
+                <Block key={index} block={block} label={heading ?? doc.heading} />
+              ))}
+            </section>
+          ))}
+        </div>
+      </main>
+    </PageTransition>
   );
 }

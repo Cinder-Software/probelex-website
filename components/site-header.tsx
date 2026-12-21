@@ -11,13 +11,13 @@ export function SiteHeader() {
       >
         {site.skipLink}
       </a>
-      <header className="shell flex items-center justify-between gap-4 py-4 sm:py-5">
+      <header className="shell flex items-center justify-between gap-2 py-4 sm:py-5">
         <Link href="/" className="flex min-h-11 min-w-11 items-center">
           <LogoMark label={site.logoLabel} className="h-7 w-auto sm:hidden" />
           <Logo label={site.logoLabel} className="hidden h-7 w-auto sm:block" />
         </Link>
         <nav aria-label={site.nav.mainLabel}>
-          <ul className="flex gap-4 sm:gap-9">
+          <ul className="flex gap-[clamp(0.5rem,3.4vw,1rem)] sm:gap-9">
             {site.nav.pages.map(({ href, label }) => (
               <li key={href}>
                 <Link href={href} className="flex min-h-11 items-center underline-offset-4 hover:underline">

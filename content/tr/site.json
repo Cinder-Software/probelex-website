@@ -175,7 +175,9 @@
     "addressLabel": "Adres",
     "headingMarked": "yazın.",
     "lead": "Sorularınız ve iş birliği için e-posta gönderin.",
-    "phoneLabel": "Telefon"
+    "phoneLabel": "Telefon",
+    "copyEmail": "E-posta adresini kopyala",
+    "copied": "E-posta adresi kopyalandı"
   },
   "notFound": {
     "heading": "Sayfa bulunamadı",

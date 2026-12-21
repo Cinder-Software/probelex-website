@@ -37,13 +37,13 @@ export function SiteFooter() {
               <div className="py-2.5">
                 <dt className="inline">{contact.emailLabel}: </dt>
                 <dd className="inline">
-                  <ContactLink field="email" className="py-3 underline underline-offset-4 hover:text-white" />
+                  <ContactLink field="email" className="press py-3 underline underline-offset-4 hover:text-white" />
                 </dd>
               </div>
               <div className="py-2.5">
                 <dt className="inline">{contact.phoneLabel}: </dt>
                 <dd className="inline">
-                  <ContactLink field="phone" className="py-3 underline underline-offset-4 hover:text-white" />
+                  <ContactLink field="phone" className="press py-3 underline underline-offset-4 hover:text-white" />
                 </dd>
               </div>
               <div className="py-2.5">

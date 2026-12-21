@@ -63,7 +63,27 @@ Köşe yarıçapı: 6 px.
   gizlenir.
 - Düzeltilmiş kâğıt (`components/correction-sheet.tsx`): üstü çizilen sözcüğün yerine geçen Kırmızı kalem renginde Lora
   italik yazılır. Kâğıt hafifçe eğik durabilir; yalnızca ana sayfa girişinde ve Hakkımızda'da kullanılır.
-- Çizim animasyonu yalnızca bu iki yerde, sayfa açılınca bir kez oynar ve 4 saniyede biter. `prefers-reduced-motion`
-  açıksa izler çizilmiş halde durur.
+- Kalem izi, sayfa açılınca ya da bölüm görünür olunca bir kez çizilir. `prefers-reduced-motion` açıksa baştan çizilidir.
 - Kabartma: yalnızca ana sayfa görselinde işaret, kâğıda mürekkepsiz basılmış ve gölgeli olabilir (`app/stamp.webp`,
   fal.ai ile üretildi). Logonun kendisine gölge ya da kabartma eklenmez.
+
+## Hareket
+
+Değerler `app/globals.css` içindeki hareket token'larındadır. `prefers-reduced-motion` açıksa yer değiştirme ve ölçek
+hareketi oynamaz.
+
+Sitede kullanılanlar:
+
+- Giriş `ease-out`, yer değiştirme `ease-in-out`. Sekme (bounce) yok.
+- Giriş 200 ms, çıkış 160 ms (%20 kısa). Eski ve yeni sayfa geçişte üst üste biner.
+- Basılan bağlantı ve düğme 0,97'ye küçülür.
+- Satırlar 30 ms arayla yerleşir; kalem izi maskeyle soldan sağa açılır.
+- Düzeltilmiş kâğıt, ana sayfa ile Hakkımızda arasında aynı öğe olarak yay çizerek taşınır.
+- Kopyalama düğmesinde simgeler bulanıklaşarak yer değiştirir, başarı bir kez nabız atar.
+- Sayfa kaydırma çubuğu ince durur ve kullanılmayınca gizlenir. Yatay kayan tabloda hep görünür.
+
+İleride eklenirse uyulacaklar:
+
+- Açılır menü 150-250 ms; 0,95 ölçekten başlar, onu açan düğmeden çıkar ve ona döner.
+- Anahtar düğmesinin topuzu hareket ederken %12 uzar.
+- Sürüklenen öğe parmağı gecikmesiz izler; sınırı aşınca lastik gibi direnir.
