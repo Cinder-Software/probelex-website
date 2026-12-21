@@ -56,7 +56,7 @@ export default function Home() {
       <section className="bg-ink text-white">
         <div className="shell flex flex-col gap-12 py-16 min-[860px]:flex-row min-[860px]:items-end min-[860px]:justify-between min-[860px]:py-28">
           <h2 className="font-serif text-h1 font-semibold">
-            {closing.heading} <PenMark variant="underline">{closing.headingMarked}</PenMark>
+            {closing.heading} <PenMark variant="closing">{closing.headingMarked}</PenMark>
           </h2>
           <p className="max-w-[22em] text-ink-muted">
             {closing.lead}{" "}

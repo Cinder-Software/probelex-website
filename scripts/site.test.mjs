@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
@@ -57,8 +57,20 @@ test("yasal metinlerde çözülmemiş yer tutucu yok", () => {
   for (const path of legalPages)
     assert.doesNotMatch(page(path).replace(/<script.*?<\/script>/gs, ""), /\{[a-zA-Z]+\}/, path);
 });
+test("yasal metinlerdeki bağlantılar", () => {
+  const main = (path) => page(path).match(/<main.*<\/main>/s)[0];
+  const base = process.env.PAGES_BASE_PATH ?? "";
+  assert.ok(main("/cookies/").includes(`href="${base}/privacy/"`));
+  const { email } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
+  for (const path of ["/privacy/", "/cookies/", "/company-information/"])
+    assert.equal(main(path).includes(`href="mailto:${email}"`), !email.startsWith("["), path);
+});
 test("site çerez ve yerel depolama kullanmaz", () => {
-  for (const path of pages) assert.doesNotMatch(page(path), /document\.cookie|googletagmanager|google-analytics/);
+  const scripts = readdirSync("out/_next/static", { recursive: true }).filter((file) => file.endsWith(".js"));
+  assert.ok(scripts.length);
+  const sources = [...pages.map(page), ...scripts.map((file) => readFileSync(join("out/_next/static", file), "utf8"))];
+  for (const source of sources)
+    assert.ok(!/document\.cookie|localStorage|sessionStorage|googletagmanager|google-analytics/.test(source));
 });
 
 test("yayın kilidi eksik şirket ve yasal bilgide durur", (t) => {
@@ -71,6 +83,9 @@ test("yayın kilidi eksik şirket ve yasal bilgide durur", (t) => {
     return spawnSync(process.execPath, [resolve("scripts/check-publish.mjs")], { cwd: dir, encoding: "utf8" });
   };
   assert.equal(check({ email: "a@example.com", docuraUrl: "[DOLDURULACAK]" }, { terms: {} }).status, 0);
+  const blank = check({ email: " " }, { terms: {} });
+  assert.equal(blank.status, 1);
+  assert.match(blank.stderr, /company\.json: email/);
   const missing = check({ email: "[DOLDURULACAK]" }, { terms: { sections: [{ blocks: ["süre [ÖNERİ: 2 yıl]"] }] } });
   assert.equal(missing.status, 1);
   assert.match(missing.stderr, /company\.json: email\n.*legal\.json: terms\.sections\.0\.blocks\.0/);

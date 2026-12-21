@@ -6,8 +6,8 @@ import { SITE_URL, pageMetadata, site } from "@/lib/site";
 import "./globals.css";
 
 const outfit = Outfit({ variable: "--font-outfit", subsets: ["latin", "latin-ext"], weight: ["400", "600"] });
-const lora = Lora({ variable: "--font-lora", subsets: ["latin", "latin-ext"], weight: ["500", "600"], style: ["normal", "italic"] });
-const jetbrainsMono = JetBrains_Mono({ variable: "--font-jetbrains-mono", subsets: ["latin", "latin-ext"], weight: ["500"] });
+const lora = Lora({ variable: "--font-lora", subsets: ["latin", "latin-ext"], weight: ["500", "600"] });
+const jetbrainsMono = JetBrains_Mono({ variable: "--font-jetbrains-mono", subsets: ["latin", "latin-ext"], weight: ["500"], preload: false });
 
 export const metadata: Metadata = {
   ...pageMetadata("/", site),

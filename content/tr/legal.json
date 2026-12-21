@@ -39,22 +39,22 @@
                 [
                   "Ziyaret kaydı: IP adresi",
                   "Sitenin sunulması ve güvenliğinin sağlanması",
-                  "Kanun m. 5/2-f: veri sorumlusunun meşru menfaati"
+                  "Kanun m. 5/2‑f: veri sorumlusunun meşru menfaati"
                 ],
                 [
                   "İletişim: ad, soyad, e-posta adresi, varsa kurum ve telefon",
                   "Başvurunuzun yanıtlanması",
-                  "Kanun m. 5/2-f; talebiniz bir sözleşmeye ilişkinse m. 5/2-c"
+                  "Kanun m. 5/2‑f; talebiniz bir sözleşmeye ilişkinse m. 5/2‑c"
                 ],
                 [
                   "İleti içeriği ve ekleri",
                   "Talebin değerlendirilmesi, gerektiğinde bir hakkın tesisi, kullanılması veya korunması",
-                  "Kanun m. 5/2-f ve m. 5/2-e"
+                  "Kanun m. 5/2‑f ve m. 5/2‑e"
                 ],
                 [
                   "Kanun kapsamındaki başvurunuza ilişkin bilgiler",
                   "Başvurunun sonuçlandırılması",
-                  "Kanun m. 5/2-ç: hukuki yükümlülüğün yerine getirilmesi"
+                  "Kanun m. 5/2‑ç: hukuki yükümlülüğün yerine getirilmesi"
                 ]
               ]
             }
@@ -150,7 +150,7 @@
       {
         "heading": "4. İletişim",
         "blocks": [
-          "Sorularınızı {email} adresine iletebilirsiniz. Kişisel verilerinize ilişkin bilgi KVKK Aydınlatma Metni'nde yer alır."
+          "Sorularınızı {email} adresine iletebilirsiniz. Kişisel verilerinize ilişkin bilgi [KVKK Aydınlatma Metni](/privacy)'nde yer alır."
         ]
       }
     ]

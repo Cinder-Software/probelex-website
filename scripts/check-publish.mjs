@@ -1,10 +1,10 @@
-// Şirket ya da yasal metinde doldurulmamış alan varsa yayını durdurur.
+// Şirket ya da yasal metinde doldurulmamış ya da boş alan varsa yayını durdurur.
 import { readFileSync } from "node:fs";
 
 const exempt = ["docuraUrl"]; // Adres yokken site bağlantı yerine "Yakında" yazar.
 
 function missing(value, path = []) {
-  if (typeof value === "string") return /\[(DOLDURULACAK|ÖNERİ)/.test(value) ? [path.join(".")] : [];
+  if (typeof value === "string") return !value.trim() || /\[(DOLDURULACAK|ÖNERİ)/.test(value) ? [path.join(".")] : [];
   return Object.entries(value).flatMap(([key, child]) => missing(child, [...path, key]));
 }
 

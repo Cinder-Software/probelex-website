@@ -11,7 +11,7 @@ export { site };
 
 // Bilinmeyen değerler "[DOLDURULACAK]" olarak durur.
 export function isFilled(value: string): boolean {
-  return !value.startsWith("[");
+  return value.trim() !== "" && !value.startsWith("[");
 }
 
 export function fillCompany(text: string): string {

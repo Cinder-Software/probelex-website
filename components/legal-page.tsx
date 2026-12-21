@@ -1,4 +1,5 @@
-import { fillCompany } from "@/lib/site";
+import Link from "next/link";
+import { company, fillCompany, isFilled } from "@/lib/site";
 
 type LegalBlock = string | { list: string[] } | { table: { head: string[]; rows: string[][] } };
 
@@ -10,38 +11,71 @@ export type LegalDoc = {
   sections: { heading?: string; blocks: LegalBlock[] }[];
 };
 
+// Metindeki [etiket](/yol) ve doldurulmuş {email} bağlantıya dönüşür.
+function LinkedText({ text }: { text: string }) {
+  return text.split(/(\[[^\]]+\]\(\/[^)]*\)|\{email\})/).map((part, index) => {
+    const link = part.match(/^\[(.+)\]\((.+)\)$/);
+    if (link)
+      return (
+        <Link key={index} href={link[2]} className="text-link text-red-pen">
+          {link[1]}
+        </Link>
+      );
+    if (part === "{email}" && isFilled(company.email))
+      return (
+        <a key={index} href={`mailto:${company.email}`} className="text-link text-red-pen">
+          {company.email}
+        </a>
+      );
+    return fillCompany(part);
+  });
+}
+
 function Block({ block, label }: { block: LegalBlock; label: string }) {
-  if (typeof block === "string") return <p>{fillCompany(block)}</p>;
+  if (typeof block === "string") return (
+      <p>
+        <LinkedText text={block} />
+      </p>
+    );
   if ("list" in block)
     return (
       <ul className="list-disc space-y-2 pl-6 marker:text-lead">
         {block.list.map((item) => (
-          <li key={item}>{fillCompany(item)}</li>
+          <li key={item}>
+            <LinkedText text={item} />
+          </li>
         ))}
       </ul>
     );
+  // Üçüncü sütun telefonda görünmeden kalmasın diye satırlar alt alta dizilir; blok düzen tablo anlamını sildiğinden roller açık yazılır.
+  const stacked = block.table.head.length > 2;
   return (
     // Klavyeyle de kaydırılabilsin diye kutu odak alır.
     <div role="region" aria-label={label} tabIndex={0} className="overflow-x-auto">
-      <table className="w-full text-left wrap-break-word">
-        <thead>
-          <tr className="border-b border-ink">
+      <table role="table" className={`w-full text-left wrap-break-word ${stacked ? "max-sm:block" : ""}`}>
+        <thead role="rowgroup" className={stacked ? "max-sm:sr-only" : undefined}>
+          <tr role="row" className="border-b border-ink">
             {block.table.head.map((cell) => (
-              <th key={cell} scope="col" className="min-w-36 py-3 pr-6 font-semibold">
+              <th key={cell} role="columnheader" scope="col" className="min-w-36 py-3 pr-6 font-semibold">
                 {cell}
               </th>
             ))}
           </tr>
         </thead>
-        <tbody>
+        <tbody role="rowgroup" className={stacked ? "max-sm:block" : undefined}>
           {block.table.rows.map(([name, ...cells]) => (
-            <tr key={name} className="border-b border-line align-top">
-              <th scope="row" className="py-3 pr-6 font-normal">
+            <tr key={name} role="row" className={`border-b border-line align-top ${stacked ? "max-sm:block max-sm:py-3" : ""}`}>
+              <th role="rowheader" scope="row" className={`py-3 pr-6 font-normal ${stacked ? "max-sm:block max-sm:font-semibold" : ""}`}>
                 {name}
               </th>
-              {cells.map((cell) => (
-                <td key={cell} className="py-3 pr-6">
-                  {fillCompany(cell)}
+              {cells.map((cell, index) => (
+                <td key={cell} role="cell" className={`py-3 pr-6 ${stacked ? "max-sm:block" : ""}`}>
+                  {stacked && (
+                    <span aria-hidden="true" className="block text-small text-lead sm:hidden">
+                      {block.table.head[index + 1]}
+                    </span>
+                  )}
+                  <LinkedText text={cell} />
                 </td>
               ))}
             </tr>

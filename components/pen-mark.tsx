@@ -5,6 +5,11 @@ const VARIANTS = {
     className: "-left-[2%] -top-[5px] h-[calc(100%+10px)] w-[104%]",
     path: "M2 47C60 41 130 45 197 39C165 42 140 44 118 47",
   },
+  // Kapanış başlığında noktaya değmesin diye daha alçak iner.
+  closing: {
+    className: "-left-2.5 -top-[5px] h-[calc(100%+10px)] w-[calc(100%+20px)]",
+    path: "M4 49C60 44 130 47 192 43C150 48 110 50 84 54",
+  },
   circle: {
     className: "-left-2.5 -top-[5px] h-[calc(100%+10px)] w-[calc(100%+20px)]",
     path: "M22 9C70 -3 180 -2 197 20S130 52 60 49S-6 30 12 12S60 2 84 3",
