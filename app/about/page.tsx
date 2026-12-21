@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { pageMetadata, site } from "@/lib/site";
-import stamp from "./stamp.jpg";
+import stamp from "./stamp.webp";
 
 const { about } = site;
 

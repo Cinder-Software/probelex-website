@@ -219,7 +219,7 @@ test("site çerez ve yerel depolama kullanmaz", () => {
 
 ### Görev 6: Hakkımızda görseli (kullanıcı onayı ister)
 
-**Dosyalar:** Yeni: `app/about/stamp.jpg`. Değişir: `app/about/page.tsx`, `content/tr/site.json`, `docs/brand/brand-guidelines.md`.
+**Dosyalar:** Yeni: `app/about/stamp.webp`. Değişir: `app/about/page.tsx`, `content/tr/site.json`, `docs/brand/brand-guidelines.md`.
 
 - [x] **Adım 1:** fal.ai maliyetini hesapla ve kullanıcıya sor; onay gelmeden üretme.
 - [x] **Adım 2:** `public/brand/probelex-mark.png` girdi verilerek üç aday üret: beyaz pamuklu kâğıda mürekkepsiz kabartma, yandan yumuşak
@@ -231,7 +231,7 @@ test("site çerez ve yerel depolama kullanmaz", () => {
 
 ### Görev 7: Yayın öncesi denetim
 
-- [ ] **Adım 1:** Lighthouse (mobil): Performance ≥ 95, diğerleri 100. Tarayıcıda çerez ve `localStorage` boş mu bak.
+- [x] **Adım 1:** Lighthouse (mobil): Performance ≥ 95, diğerleri 100. Tarayıcıda çerez ve `localStorage` boş mu bak.
 - [ ] **Adım 2:** `code-review` ve `security-review`; bulguları düzelt.
 - [ ] **Adım 3:** `docs/yapilacaklar.md`'yi güncelle, `graphify update .` çalıştır.
 - [ ] **Adım 4:** Yayın için kullanıcıdan beklenenler tamamsa [Yayın rehberi](../guides/deploy-guide.md) adımları birlikte yürütülür: alan adı
