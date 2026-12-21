@@ -3,8 +3,51 @@
   "title": "Probelex | Titiz işler için yazılım",
   "description": "Probelex, Docura'yı geliştiren yazılım şirketidir.",
   "logoLabel": "Probelex",
+  "skipLink": "İçeriğe geç",
+  "nav": {
+    "mainLabel": "Ana menü",
+    "pagesLabel": "Sayfalar",
+    "legalLabel": "Yasal bilgiler",
+    "pages": [
+      {
+        "href": "/#products",
+        "label": "Ürünler"
+      },
+      {
+        "href": "/about",
+        "label": "Hakkımızda"
+      },
+      {
+        "href": "/contact",
+        "label": "İletişim"
+      }
+    ],
+    "legal": [
+      {
+        "href": "/privacy",
+        "label": "KVKK Aydınlatma Metni"
+      },
+      {
+        "href": "/cookies",
+        "label": "Çerez Politikası"
+      },
+      {
+        "href": "/terms",
+        "label": "Kullanım Koşulları"
+      },
+      {
+        "href": "/company-information",
+        "label": "Şirket Bilgileri"
+      }
+    ]
+  },
   "home": {
     "heading": "Titiz işler için yazılım",
     "lead": "Probelex, Docura'yı geliştiren yazılım şirketidir."
+  },
+  "notFound": {
+    "heading": "Sayfa bulunamadı",
+    "lead": "Aradığınız sayfa kaldırılmış ya da adres yanlış yazılmış olabilir.",
+    "action": "Ana Sayfaya Dön"
   }
 }

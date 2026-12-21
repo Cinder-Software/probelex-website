@@ -61,8 +61,8 @@ yazılmaz. Dört yasal sayfa tek bileşenden üretilir. Testler derlenmiş `out/
 - `fillCompany(text: string): string` — `{legalName}` gibi yer tutucuları `company` değeriyle değiştirir; bilinmeyen anahtarda hata atar.
 - `pageMetadata(path: string, seo: { title: string; description: string }): Metadata` — canonical, Open Graph (`locale: "tr_TR"`, görsel `/brand/og.png`) ve başlık.
 
-- [ ] **Adım 1:** `feat/site-pages` dalını aç.
-- [ ] **Adım 2:** `package.json`'a `"test": "node --test scripts/site.test.mjs"` ekle; başarısız testi yaz:
+- [x] **Adım 1:** `feat/site-pages` dalını aç.
+- [x] **Adım 2:** `package.json`'a `"test": "node --test scripts/site.test.mjs"` ekle; başarısız testi yaz:
 
 ```js
 import { test } from "node:test";
@@ -86,14 +86,14 @@ for (const path of pages) {
 }
 ```
 
-- [ ] **Adım 3:** `rtk npm run build && npm test`. Beklenen: `og:image` satırında FAIL.
-- [ ] **Adım 4:** `lib/site.ts` işlevlerini yaz. `SITE_URL` için `??` yerine `||` kullan: iş akışı boş değişkeni `""` olarak verir.
-- [ ] **Adım 5:** `site.json` başlığı "Probelex | Titiz işler için yazılım", açıklaması "Probelex, Docura'yı geliştiren yazılım
+- [x] **Adım 3:** `rtk npm run build && npm test`. Beklenen: `og:image` satırında FAIL.
+- [x] **Adım 4:** `lib/site.ts` işlevlerini yaz. `SITE_URL` için `??` yerine `||` kullan: iş akışı boş değişkeni `""` olarak verir.
+- [x] **Adım 5:** `site.json` başlığı "Probelex | Titiz işler için yazılım", açıklaması "Probelex, Docura'yı geliştiren yazılım
   şirketidir." olur. `app/layout.tsx` `pageMetadata("/", …)` kullanır; `app/sitemap.ts` kök adresi sonunda `/` ile verir.
-- [ ] **Adım 6:** `public/brand/og.png` üret (1200×630): beyaz zemin, logo, "Titiz işler için yazılım", kalem izi. Yerel HTML'in
+- [x] **Adım 6:** `public/brand/og.png` üret (1200×630): beyaz zemin, logo, "Titiz işler için yazılım", kalem izi. Yerel HTML'in
   Chrome ekran görüntüsü; fal.ai gerekmez.
-- [ ] **Adım 7:** `NEXT_PUBLIC_SITE_URL= rtk npm run build && npm test`. Beklenen: PASS.
-- [ ] **Adım 8:** Commit: `feat: içerik katmanı ve çıktı testleri`.
+- [x] **Adım 7:** `NEXT_PUBLIC_SITE_URL= rtk npm run build && npm test`. Beklenen: PASS.
+- [x] **Adım 8:** Commit: `feat: içerik katmanı ve çıktı testleri`.
 
 ### Görev 2: Ortak çerçeve ve 404
 
@@ -102,7 +102,7 @@ for (const path of pages) {
 
 **Üretir:** `SiteHeader()`, `SiteFooter()`; ikisi de `app/layout.tsx` içinde, `<main id="content">` sayfalarda.
 
-- [ ] **Adım 1:** Başarısız test:
+- [x] **Adım 1:** Başarısız test:
 
 ```js
 test("çerçeve bağlantıları", () => {
@@ -118,12 +118,12 @@ test("404 ana sayfaya döndürür", () => {
 });
 ```
 
-- [ ] **Adım 2:** Derle ve testi çalıştır. Beklenen: FAIL.
-- [ ] **Adım 3:** Bileşenleri yaz. Menüde logo ve üç bağlantı (Ürünler, Hakkımızda, İletişim) yan yana durur; hamburger menü yok,
+- [x] **Adım 2:** Derle ve testi çalıştır. Beklenen: FAIL.
+- [x] **Adım 3:** Bileşenleri yaz. Menüde logo ve üç bağlantı (Ürünler, Hakkımızda, İletişim) yan yana durur; hamburger menü yok,
   360 px'e sığar. Alt bilgide sayfa ve yasal bağlantılar iki grup, altında `company.legalName` (`isFilled` değilse "Probelex").
   İlk odaklanan öğe "İçeriğe geç" bağlantısıdır.
-- [ ] **Adım 4:** Lint, derleme, test. Beklenen: PASS.
-- [ ] **Adım 5:** Commit: `feat: menü, alt bilgi ve 404 sayfası`.
+- [x] **Adım 4:** Lint, derleme, test. Beklenen: PASS.
+- [x] **Adım 5:** Commit: `feat: menü, alt bilgi ve 404 sayfası`.
 
 ### Görev 3: Ana sayfa
 

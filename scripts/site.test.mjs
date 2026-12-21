@@ -17,3 +17,15 @@ for (const path of pages) {
     assert.ok(readFileSync("out/sitemap.xml", "utf8").includes(`<loc>https://probelex.com${path}</loc>`));
   });
 }
+
+test("çerçeve bağlantıları", () => {
+  const html = page("/");
+  for (const href of ["/#products", "/about/", "/contact/", "/privacy/", "/cookies/", "/terms/", "/company-information/"])
+    assert.ok(html.includes(`href="${href}"`), href);
+  assert.ok(html.includes('href="#content"'));
+});
+test("404 ana sayfaya döndürür", () => {
+  const html = readFileSync("out/404.html", "utf8");
+  assert.ok(html.includes("Sayfa bulunamadı"));
+  assert.ok(html.includes("Ana Sayfaya Dön"));
+});
