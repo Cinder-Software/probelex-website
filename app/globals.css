@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Marka token'ları: docs/brand/brand-guidelines.md */
+@theme inline {
+  --color-ink: #0e1a2b;
+  --color-red-pen: #c8402b;
+  --color-lead: #5b6573;
+  --color-line: #e6e8eb;
+  --color-fog: #f4f5f7;
+  --color-ink-muted: #a9b1bc;
+  --color-red-pen-on-ink: #ee6a54;
+  --color-line-on-ink: #2a3a50;
+  --font-sans: var(--font-outfit);
+  --font-serif: var(--font-lora);
+  --font-mono: var(--font-jetbrains-mono);
+  --radius-brand: 6px;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+}
+
+::selection {
+  background: var(--color-red-pen);
+  color: #ffffff;
+}
