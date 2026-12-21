@@ -1,7 +1,8 @@
 # Marka rehberi
 
 Kaynak: claude.ai'daki "Probelex logo taslakları" tasarım tuvali, Marka panosu (2026-12-21). Kod karşılıkları:
-logo `components/logo.tsx`, favicon `app/icon.svg`, token'lar `app/globals.css`.
+logo `components/logo.tsx`, favicon `app/icon.svg` ve `app/favicon.ico`, iOS ikonu `app/apple-icon.png`, token'lar
+`app/globals.css`. Logo dosyaları (logo kit v4, SVG ve PNG): `public/brand/`.
 
 ## Logo
 

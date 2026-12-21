@@ -21,6 +21,7 @@ const organizationJsonLd = {
   "@type": "Organization",
   name: site.name,
   url: SITE_URL,
+  logo: `${SITE_URL}/brand/probelex-icon.png`,
   description: site.description,
 };
 
