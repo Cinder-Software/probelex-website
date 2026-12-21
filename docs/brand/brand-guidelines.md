@@ -56,10 +56,14 @@ Köşe yarıçapı: 6 px.
 
 - Büyük başlık: yalnızca ana sayfa girişinde Lora 600, 92/104, -0.02em; 860 px altında 46/54 (`text-hero`,
   `text-hero-sm`).
-- Kalem izi: Kırmızı kalem, bir sözcüğün altını çizen ya da onu daire içine alan el çizimi iz olarak kullanılabilir
-  (`components/pen-mark.tsx`). Mürekkep zeminde `red-pen-on-ink` olur. İz yalnızca süstür, anlam taşımaz; ekran
-  okuyucudan gizlenir.
-- Çizim animasyonu yalnızca ana sayfa girişinde, bir kez, 0,9 saniye oynar. `prefers-reduced-motion` açıksa iz çizilmiş
-  halde durur.
-- Kabartma: yalnızca Hakkımızda görselinde işaret, kâğıda mürekkepsiz basılmış ve gölgeli olabilir
-  (`app/about/stamp.webp`, fal.ai ile üretildi). Logonun kendisine gölge ya da kabartma eklenmez.
+- Ara başlık ölçüleri: ana sayfada bölüm başlığı 48/56 (telefon 34/40, `text-statement`), ilke başlığı 30/38
+  (`text-h2-sm`), kabartma görselinin üstündeki cümle 40/50.
+- Kalem izi: Kırmızı kalem, bir sözcüğün altını ya da üstünü çizen veya onu daire içine alan el çizimi iz olarak
+  kullanılabilir (`components/pen-mark.tsx`). Mürekkep zeminde `red-pen-on-ink` olur. İz süstür; ekran okuyucudan
+  gizlenir.
+- Düzeltilmiş kâğıt (`components/correction-sheet.tsx`): üstü çizilen sözcüğün yerine geçen Kırmızı kalem renginde Lora
+  italik yazılır. Kâğıt hafifçe eğik durabilir; yalnızca ana sayfa girişinde ve Hakkımızda'da kullanılır.
+- Çizim animasyonu yalnızca bu iki yerde, sayfa açılınca bir kez oynar ve 4 saniyede biter. `prefers-reduced-motion`
+  açıksa izler çizilmiş halde durur.
+- Kabartma: yalnızca ana sayfa görselinde işaret, kâğıda mürekkepsiz basılmış ve gölgeli olabilir (`app/stamp.webp`,
+  fal.ai ile üretildi). Logonun kendisine gölge ya da kabartma eklenmez.

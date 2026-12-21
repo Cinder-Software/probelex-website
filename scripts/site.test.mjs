@@ -30,6 +30,12 @@ test("çerçeve bağlantıları", () => {
     assert.ok(html.includes(`href="${base}${href}"`), href);
   assert.ok(html.includes('href="#content"'));
 });
+test("alt bilgi iletişim, unvan ve MERSİS gösterir", () => {
+  const { phone, address, legalName, mersis } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
+  const footer = page("/").match(/<footer.*<\/footer>/s)[0].replace(/<!-- -->/g, "");
+  for (const text of [phone, address, `© 2026 ${legalName}`, `MERSİS: ${mersis}`]) assert.ok(footer.includes(text), text);
+});
+
 test("404 ana sayfaya döndürür", () => {
   const html = readFileSync("out/404.html", "utf8");
   assert.ok(html.includes("Sayfa bulunamadı"));
@@ -40,6 +46,7 @@ test("ana sayfa içeriği", () => {
   const text = html.replace(/<svg.*?<\/svg>/gs, "").replace(/<[^>]+>/g, "");
   assert.ok(text.includes("Titiz işler için yazılım"));
   assert.ok(text.includes("Son söz sizde."));
+  assert.ok(!/avukat|dilekçe/i.test(html.slice(html.indexOf("<main"), html.indexOf('id="products"')))); // hukuk yalnızca Docura bölümünde geçer
   assert.ok(html.includes('id="products"'));
   assert.ok(!text.includes("Hukukçular için yazılım"));
   const { docuraUrl } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));

@@ -24,7 +24,7 @@ Kaçınılacaklar:
 | --- | --- | --- |
 | `/` | Ana sayfa | Şirketi ve Docura'yı bir bakışta anlatmak |
 | `/about` | Hakkımızda | Ne yaptığımızı ve nasıl çalıştığımızı anlatmak |
-| `/contact` | İletişim | E-posta ve adres vermek |
+| `/contact` | İletişim | E-posta, telefon ve adres vermek |
 | `/privacy` | KVKK Aydınlatma Metni | KVKK m. 10 bilgilendirmesi |
 | `/cookies` | Çerez Politikası | Çerez kullanılmadığını açıklamak |
 | `/terms` | Kullanım Koşulları | Fikri haklar, sorumluluk sınırı, dış bağlantılar |
@@ -38,19 +38,22 @@ Ayrı ürün sayfası yok; ikinci ürün gelince `/products` açılır. Kariyer 
 Ortak:
 
 - Üst menü: logo, Ürünler (`/#products`), Hakkımızda, İletişim.
-- Alt bilgi: logo, sayfa bağlantıları, dört yasal sayfa, şirket unvanı.
+- Alt bilgi (koyu zemin): logo; Şirket, Yasal ve İletişim sütunları; ticaret unvanı, MERSİS ve çerez notu.
 
 Ana sayfa:
 
-1. Giriş: "Titiz işler için yazılım". "Titiz" sözcüğünün altı kırmızı kalemle çizilir. Alt satır: "Probelex, Docura'yı
-   geliştiren yazılım şirketidir."
-2. Docura (`#products`): kısa açıklama, ürün sitesine bağlantı, kırmızı kalemle işaretlenmiş kurgu dilekçe taslağı.
-3. Kapanış (koyu zemin): "Son söz sizde." ve iletişim bağlantısı.
+1. Giriş: "Titiz işler için yazılım". "Titiz" sözcüğünün altı kırmızı kalemle çizilir. Alt satır: "Probelex, hata payı
+   düşük işler için yazılım geliştirir." Yanda, üç cümlesi kırmızı kalemle düzeltilen kâğıt.
+2. Neden (koyu zemin): "Küçük hatanın büyük sonucu olur." ve daire içine alınmış üç örnek.
+3. Nasıl çalışıyoruz: üç ilke, her birinin yanında küçük bir örnek.
+4. Kabartma görseli: "Adımızı, titizlikle yaptığımız işe basarız."
+5. Docura (`#products`): bir cümle, kurgu verili takvim ekranı, ürün sitesine bağlantı.
+6. Kapanış (koyu zemin): "Son söz sizde." ve iletişim bağlantısı.
 
-Hakkımızda: ne yapıyoruz; nasıl çalışıyoruz (son söz kullanıcıda, veri titizlikle korunur); kâğıda kabartma basılı
-Probelex işareti görseli; Şirket Bilgileri bağlantısı.
+Hakkımızda: ne yapıyoruz; nasıl çalışıyoruz (son söz kullanıcıda, veri titizlikle korunur); kırmızı kalemle düzeltilmiş
+kâğıt; Şirket Bilgileri bağlantısı.
 
-İletişim: e-posta ve adres. Form yok.
+İletişim: e-posta, telefon ve adres. Form yok.
 
 Yasal sayfalar: tek metin düzeni, güncelleme tarihi, bölüm başlıkları. Metinler avukat onayından önce yayınlanmaz.
 
@@ -66,7 +69,7 @@ Yasal sayfalar: tek metin düzeni, güncelleme tarihi, bölüm başlıkları. Me
 - Beyaz zemin, büyük Lora başlık; tek akılda kalan öğe kırmızı kalem izidir. Çizim bir kez oynar,
   `prefers-reduced-motion` açıksa hareketsiz görünür.
 - Marka rehberine eklenecek istisnalar: girişte büyük başlık boyutu (masaüstü 92/104, telefon 46/54), Kırmızı kalem
-  renginin kalem izi olarak kullanımı, Hakkımızda görselinde işaretin kabartma ve gölgeli olması.
+  renginin kalem izi olarak kullanımı, ana sayfa görselinde işaretin kabartma ve gölgeli olması.
 - fal.ai yalnızca kabartma görseli ve gerekirse paylaşım görseli için kullanılır. Üretimden önce maliyet onayı alınır,
   adaylar arasından kullanıcı seçer.
 
@@ -75,7 +78,7 @@ Değerlendirilen yönler:
 | Yön | Sonuç |
 | --- | --- |
 | Belge düzeni, sade giriş ve kırmızı kalem | Seçildi: hızlı açılır, logodan ve belge dünyasından doğar |
-| Girişte damgalı kâğıt | Hakkımızda sayfasına taşındı |
+| Girişte damgalı kâğıt | Ana sayfada ayrı bölüm oldu |
 | Fotoğraf ağırlıklı site | Elendi: daha ağır, Docura'nın açılışına benziyor |
 | Ürün vitrini | Elendi: Docura'nın sitesini tekrar ediyor |
 | Dilekçe düzeni | Elendi: şirketi yalnızca hukukla sınırlıyor |
@@ -99,3 +102,4 @@ Değerlendirilen yönler:
 - 2026-12-21: Yalnızca Türkçe; İngilizce sürüm şimdilik yok.
 - 2026-12-21: Ana adres probelex.com; probelex.com.tr ona yönlenir. İki alan adı da henüz kaydedilmedi.
 - 2026-12-21: Sayfa haritası ve bölümler onaylandı.
+- 2026-12-22: Ana sayfa zenginleştirildi, ürün geri çekildi: Docura tek kısa bölümde anlatılır. Kurgu dilekçe kalktı.

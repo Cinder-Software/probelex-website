@@ -1,7 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
+import { CorrectionSheet } from "@/components/correction-sheet";
 import { pageMetadata, site } from "@/lib/site";
-import stamp from "./stamp.webp";
 
 const { about } = site;
 
@@ -9,16 +8,12 @@ export const metadata = pageMetadata("/about/", about);
 
 export default function About() {
   return (
-    <main id="content" className="shell flex-1 pb-20 pt-12 min-[860px]:pb-30 min-[860px]:pt-22">
-      <h1 className="max-w-[14em] font-serif text-h1 font-semibold">{about.heading}</h1>
-      <Image
-        src={stamp}
-        alt={about.imageAlt}
-        loading="eager"
-        fetchPriority="high"
-        className="mt-14 aspect-3/2 w-full rounded-brand object-cover min-[860px]:mt-20 min-[860px]:aspect-2/1"
-      />
-      <div className="mt-14 min-[860px]:mt-20">
+    <main id="content" className="shell flex-1 overflow-x-clip pb-20 pt-12 min-[860px]:pb-30 min-[860px]:pt-22">
+      <div className="grid gap-14 min-[1100px]:grid-cols-[1.12fr_1fr] min-[1100px]:gap-12">
+        <h1 className="max-w-[14em] font-serif text-h1 font-semibold">{about.heading}</h1>
+        <CorrectionSheet corrections={about.corrections} />
+      </div>
+      <div className="mt-16 min-[860px]:mt-24">
         {about.sections.map(({ heading, body }) => (
           <section
             key={heading}

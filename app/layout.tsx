@@ -7,6 +7,7 @@ import "./globals.css";
 
 const outfit = Outfit({ variable: "--font-outfit", subsets: ["latin", "latin-ext"], weight: ["400", "600"] });
 const lora = Lora({ variable: "--font-lora", subsets: ["latin", "latin-ext"], weight: ["500", "600"] });
+const loraItalic = Lora({ variable: "--font-lora-italic", subsets: ["latin", "latin-ext"], weight: ["500"], style: "italic", preload: false });
 const jetbrainsMono = JetBrains_Mono({ variable: "--font-jetbrains-mono", subsets: ["latin", "latin-ext"], weight: ["500"], preload: false });
 
 export const metadata: Metadata = {
@@ -27,7 +28,7 @@ const organizationJsonLd = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="tr" className={`${outfit.variable} ${lora.variable} ${jetbrainsMono.variable} h-full antialiased`}>
+    <html lang="tr" className={`${outfit.variable} ${lora.variable} ${loraItalic.variable} ${jetbrainsMono.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col font-sans text-body">
         <SiteHeader />
         {children}

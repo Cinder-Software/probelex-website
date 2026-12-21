@@ -12,6 +12,7 @@
   --color-line-on-ink: #2a3a50;
   --font-sans: var(--font-outfit);
   --font-serif: var(--font-lora);
+  --font-serif-italic: var(--font-lora-italic);
   --font-mono: var(--font-jetbrains-mono);
   --radius-brand: 6px;
   --shadow-sheet: 0 24px 60px -20px rgb(14 26 43 / 0.28);
@@ -24,8 +25,13 @@
   --text-h1: clamp(2.25rem, 10vw, 3.5rem);
   --text-h1--line-height: 1.0714;
   --text-h1--letter-spacing: -0.01em;
+  --text-statement: clamp(2.125rem, 9vw, 3rem);
+  --text-statement--line-height: 1.1667;
+  --text-statement--letter-spacing: -0.01em;
   --text-h2: 2.25rem;
   --text-h2--line-height: 2.75rem;
+  --text-h2-sm: 1.875rem;
+  --text-h2-sm--line-height: 2.375rem;
   --text-h3: 1.5rem;
   --text-h3--line-height: 2rem;
   --text-body: 1.0625rem;
@@ -65,20 +71,26 @@ body {
   color: #ffffff;
 }
 
-/* Kalem izi bir kez çizilir. Kesik çizgi yalnızca animasyon sürerken var; bitince ya da hareket kapalıyken iz tam görünür. */
+/* Kalem izi ve düzeltmeler soldan sağa bir kez belirir. Hareket kapalıyken hepsi baştan görünür. */
 @media (prefers-reduced-motion: no-preference) {
-  .pen-draw path {
-    animation: pen-draw 0.9s 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  .pen-draw svg,
+  .corrections del svg,
+  .corrections ins {
+    animation: pen-wipe 0.55s cubic-bezier(0.3, 0.7, 0.2, 1) var(--pen-delay, 0.3s) backwards;
+  }
+  .corrections p:nth-of-type(1) { --pen-delay: 1s; }
+  .corrections p:nth-of-type(2) { --pen-delay: 1.9s; }
+  .corrections p:nth-of-type(3) { --pen-delay: 2.8s; }
+  .corrections ins {
+    animation-delay: calc(var(--pen-delay) + 0.4s);
   }
 }
 
-@keyframes pen-draw {
+@keyframes pen-wipe {
   from {
-    stroke-dasharray: 1 2;
-    stroke-dashoffset: 1;
+    clip-path: inset(-20% 105% -20% -5%);
   }
   to {
-    stroke-dasharray: 1 2;
-    stroke-dashoffset: 0;
+    clip-path: inset(-20% -8% -20% -5%);
   }
 }

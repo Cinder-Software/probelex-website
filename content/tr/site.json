@@ -6,8 +6,6 @@
   "skipLink": "İçeriğe geç",
   "nav": {
     "mainLabel": "Ana menü",
-    "pagesLabel": "Sayfalar",
-    "legalLabel": "Yasal bilgiler",
     "pages": [
       {
         "href": "/#products",
@@ -39,30 +37,88 @@
         "href": "/company-information",
         "label": "Şirket Bilgileri"
       }
-    ]
+    ],
+    "home": {
+      "href": "/",
+      "label": "Ana Sayfa"
+    }
   },
   "home": {
     "hero": {
       "headingMarked": "Titiz",
       "headingRest": "işler",
       "headingSecondLine": "için yazılım",
-      "lead": "Probelex, Docura'yı geliştiren yazılım şirketidir."
+      "lead": "Probelex, hata payı düşük işler için yazılım geliştirir.",
+      "corrections": [
+        {
+          "text": "Yazılım",
+          "wrong": "karar verir.",
+          "right": "hazırlar."
+        },
+        {
+          "text": "Eksikleri",
+          "wrong": "gizler.",
+          "right": "gösterir."
+        },
+        {
+          "text": "Son söz",
+          "wrong": "yazılımın.",
+          "right": "sizin."
+        }
+      ]
     },
-    "docura": {
-      "heading": "Docura",
-      "lead": "Avukatlar için dosya yönetimi, belge üretimi, belge analizi ve içtihat araştırması tek yerde.",
-      "action": "Docura'yı inceleyin",
-      "document": {
-        "caption": "Kurgu örnek",
-        "title": "Dava dilekçesi",
-        "defendantLabel": "Davalı:",
-        "defendant": "[DOLDURULACAK]",
-        "subjectLabel": "Konu:",
-        "subject": "Hizmet bedeli alacağının tahsili istemidir.",
-        "body": "Taraflar arasındaki hizmet sözleşmesi uyarınca müvekkil, üstlendiği işi eksiksiz yerine getirmiş; davalı ise bedeli ödememiştir.",
-        "groundsLabel": "Hukuki nedenler:",
-        "grounds": "[KONTROL EDİLMELİ]"
+    "why": {
+      "heading": "Küçük hatanın büyük sonucu olur.",
+      "lead": "Bu hataların önemsiz sayılmadığı işler için yazılım geliştiriyoruz.",
+      "items": [
+        {
+          "text": "Yanlış yazılan bir",
+          "marked": "tarih"
+        },
+        {
+          "text": "Boş kalan bir",
+          "marked": "alan"
+        },
+        {
+          "text": "Gözden kaçan bir",
+          "marked": "satır"
+        }
+      ]
+    },
+    "how": {
+      "heading": "Nasıl çalışıyoruz",
+      "decision": {
+        "heading": "Son söz kullanıcıda",
+        "body": "Yazılım hazırlar, önerir ve eksikleri gösterir. Kararı kullanan kişi verir.",
+        "draft": "Taslak hazır.",
+        "final": "Kararı siz verin."
+      },
+      "gaps": {
+        "heading": "Eksik, açıkça işaretlenir",
+        "body": "Emin olunmayan bilgi kesinmiş gibi sunulmaz. Tamamlanacak ve kontrol edilecek yerler görünür kalır.",
+        "dateLabel": "Teslim tarihi",
+        "date": "15 Ocak 2027",
+        "ownerLabel": "Sorumlu",
+        "owner": "eksik",
+        "amountLabel": "Tutar",
+        "amount": "kontrol edilmeli"
+      },
+      "data": {
+        "heading": "Veri titizlik ister",
+        "body": "Hangi verinin neden işlendiğini açıkça yazarız, gerekmeyeni istemeyiz.",
+        "facts": [
+          "Bu sitede çerez yok.",
+          "Bu sitede takip aracı yok.",
+          "Bu sitede doldurulacak form yok."
+        ]
       }
+    },
+    "stampText": "Adımızı, titizlikle yaptığımız işe basarız.",
+    "docura": {
+      "heading": "Ürünümüz: Docura",
+      "lead": "Avukatların dosya, belge ve takvim işlerini tek yerde toplar.",
+      "action": "Docura'yı inceleyin",
+      "imageAlt": "Docura takvim ekranı: kurgu duruşma, görüşme ve görevler; yanda yaklaşan süreler."
     },
     "closing": {
       "heading": "Son söz",
@@ -75,7 +131,6 @@
     "title": "Hakkımızda",
     "description": "Probelex, hata payı düşük işler için yazılım geliştirir. Docura'yı geliştiren şirketin ne yaptığını ve nasıl çalıştığını okuyun.",
     "heading": "Yazılımı titizlikle geliştiriyoruz",
-    "imageAlt": "Beyaz kâğıda mürekkepsiz basılmış Probelex işareti",
     "sections": [
       {
         "heading": "Ne yapıyoruz",
@@ -93,18 +148,46 @@
     "companyInformation": {
       "lead": "Unvan, merkez ve sicil bilgileri:",
       "action": "Şirket Bilgileri"
-    }
+    },
+    "corrections": [
+      {
+        "text": "Belirsiz yeri",
+        "wrong": "geçeriz.",
+        "right": "işaretleriz."
+      },
+      {
+        "text": "Gereksiz veriyi",
+        "wrong": "isteriz.",
+        "right": "istemeyiz."
+      },
+      {
+        "text": "Kararı",
+        "wrong": "veririz.",
+        "right": "size bırakırız."
+      }
+    ]
   },
   "contact": {
     "title": "İletişim",
-    "description": "Sorularınız ve iş birliği için Probelex'e yazın. Docura'yı geliştiren şirketin e-posta adresi ve açık adresi bu sayfada.",
-    "heading": "Bize yazın",
+    "description": "Sorularınız ve iş birliği için Probelex'e yazın. Docura'yı geliştiren şirketin e-posta adresi, telefonu ve açık adresi bu sayfada.",
+    "heading": "Bize",
     "emailLabel": "E-posta",
-    "addressLabel": "Adres"
+    "addressLabel": "Adres",
+    "headingMarked": "yazın.",
+    "lead": "Sorularınız ve iş birliği için e-posta gönderin.",
+    "phoneLabel": "Telefon"
   },
   "notFound": {
     "heading": "Sayfa bulunamadı",
     "lead": "Aradığınız sayfa kaldırılmış ya da adres yanlış yazılmış olabilir.",
     "action": "Ana Sayfaya Dön"
+  },
+  "footer": {
+    "companyHeading": "Şirket",
+    "legalHeading": "Yasal",
+    "contactHeading": "İletişim",
+    "copyright": "© 2026",
+    "mersisLabel": "MERSİS",
+    "cookieNote": "Bu site çerez kullanmaz."
   }
 }
