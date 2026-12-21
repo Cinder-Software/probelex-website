@@ -7,6 +7,7 @@ import { join, resolve } from "node:path";
 
 export const page = (path) => readFileSync(`out${path}index.html`, "utf8");
 const legalPages = ["/privacy/", "/cookies/", "/terms/", "/company-information/"];
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://probelex.com";
 const pages = ["/", "/about/", "/contact/", ...legalPages]; // her sayfa görevi kendi rotasını ekler
 
 for (const path of pages) {
@@ -14,11 +15,11 @@ for (const path of pages) {
     const html = page(path);
     assert.match(html, /<html lang="tr"/);
     assert.equal(html.match(/<h1[ >]/g)?.length, 1);
-    assert.ok(html.includes(`<link rel="canonical" href="https://probelex.com${path}"`));
-    assert.match(html, /property="og:image" content="https:\/\/probelex\.com\/brand\/og\.png"/);
+    assert.ok(html.includes(`<link rel="canonical" href="${siteUrl}${path}"`));
+    assert.ok(html.includes(`property="og:image" content="${siteUrl}/brand/og.png"`));
     assert.ok(html.match(/<title>([^<]*)/)[1].length <= 60);
     assert.ok(html.match(/name="description" content="([^"]*)"/)[1].length <= 155);
-    assert.ok(readFileSync("out/sitemap.xml", "utf8").includes(`<loc>https://probelex.com${path}</loc>`));
+    assert.ok(readFileSync("out/sitemap.xml", "utf8").includes(`<loc>${siteUrl}${path}</loc>`));
   });
 }
 

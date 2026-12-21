@@ -232,7 +232,7 @@ test("site çerez ve yerel depolama kullanmaz", () => {
 ### Görev 7: Yayın öncesi denetim
 
 - [x] **Adım 1:** Lighthouse (mobil): Performance ≥ 95, diğerleri 100. Tarayıcıda çerez ve `localStorage` boş mu bak.
-- [ ] **Adım 2:** `code-review` ve `security-review`; bulguları düzelt.
-- [ ] **Adım 3:** `docs/yapilacaklar.md`'yi güncelle, `graphify update .` çalıştır.
+- [x] **Adım 2:** `code-review` ve `security-review`; bulguları düzelt.
+- [x] **Adım 3:** `docs/yapilacaklar.md`'yi güncelle, `graphify update .` çalıştır.
 - [ ] **Adım 4:** Yayın için kullanıcıdan beklenenler tamamsa [Yayın rehberi](../guides/deploy-guide.md) adımları birlikte yürütülür: alan adı
   kaydı, şirket bilgileri, avukat onayı, repo görünürlüğü, push onayı.
