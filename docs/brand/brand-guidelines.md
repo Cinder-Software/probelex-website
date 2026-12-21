@@ -61,3 +61,5 @@ Köşe yarıçapı: 6 px.
   okuyucudan gizlenir.
 - Çizim animasyonu yalnızca ana sayfa girişinde, bir kez, 0,9 saniye oynar. `prefers-reduced-motion` açıksa iz çizilmiş
   halde durur.
+- Kabartma: yalnızca Hakkımızda görselinde işaret, kâğıda mürekkepsiz basılmış ve gölgeli olabilir
+  (`app/about/stamp.jpg`, fal.ai ile üretildi). Logonun kendisine gölge ya da kabartma eklenmez.

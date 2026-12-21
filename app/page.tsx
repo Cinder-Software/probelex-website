@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PenMark } from "@/components/pen-mark";
-import { company, isFilled, site } from "@/lib/site";
+import { company, site } from "@/lib/site";
 
 const { hero, docura, closing } = site.home;
 const { document } = docura;
@@ -22,13 +22,9 @@ export default function Home() {
             <h2 className="font-serif text-h2 font-semibold">{docura.heading}</h2>
             <p className="mt-4.5 max-w-[27em]">{docura.lead}</p>
             <p className="mt-4.5">
-              {isFilled(company.docuraUrl) ? (
-                <a href={company.docuraUrl} className="text-link text-red-pen">
-                  {docura.action}
-                </a>
-              ) : (
-                <span className="text-lead">{docura.soon}</span>
-              )}
+              <a href={company.docuraUrl} className="text-link text-red-pen">
+                {docura.action}
+              </a>
             </p>
           </div>
           {/* Sayfa geniş ekranda pencerenin sağ kenarından taşar, altta koyu bölümün üstüne biner. */}

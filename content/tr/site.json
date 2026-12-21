@@ -52,7 +52,6 @@
       "heading": "Docura",
       "lead": "Avukatlar için dosya yönetimi, belge üretimi, belge analizi ve içtihat araştırması tek yerde.",
       "action": "Docura'yı inceleyin",
-      "soon": "Yakında",
       "document": {
         "caption": "Kurgu örnek",
         "title": "Dava dilekçesi",
@@ -76,6 +75,7 @@
     "title": "Hakkımızda",
     "description": "Probelex, hata payı düşük işler için yazılım geliştirir. Docura'yı geliştiren şirketin ne yaptığını ve nasıl çalıştığını okuyun.",
     "heading": "Yazılımı titizlikle geliştiriyoruz",
+    "imageAlt": "Beyaz kâğıda mürekkepsiz basılmış Probelex işareti",
     "sections": [
       {
         "heading": "Ne yapıyoruz",

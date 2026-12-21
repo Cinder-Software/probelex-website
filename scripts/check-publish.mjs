@@ -1,16 +1,16 @@
 // Şirket ya da yasal metinde doldurulmamış ya da boş alan varsa yayını durdurur.
 import { readFileSync } from "node:fs";
 
-const exempt = ["docuraUrl"]; // Adres yokken site bağlantı yerine "Yakında" yazar.
+// docura.com.tr 2026-12-21'de kayıtlı değildi; kaydı başkası alırsa bağlantı ona gider. Alan adı alınınca bu denetimi sil.
+const unregistered = "https://docura.com.tr";
 
 function missing(value, path = []) {
-  if (typeof value === "string") return !value.trim() || /\[(DOLDURULACAK|ÖNERİ)/.test(value) ? [path.join(".")] : [];
+  if (typeof value === "string") return !value.trim() || /\[(DOLDURULACAK|ÖNERİ)/.test(value) || value === unregistered ? [path.join(".")] : [];
   return Object.entries(value).flatMap(([key, child]) => missing(child, [...path, key]));
 }
 
 const found = ["company.json", "legal.json"].flatMap((file) =>
   missing(JSON.parse(readFileSync(`content/tr/${file}`, "utf8")))
-    .filter((key) => !exempt.includes(key))
     .map((key) => `content/tr/${file}: ${key}`),
 );
 

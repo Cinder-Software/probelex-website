@@ -42,8 +42,7 @@ test("ana sayfa içeriği", () => {
   assert.ok(html.includes('id="products"'));
   assert.ok(!text.includes("Hukukçular için yazılım"));
   const { docuraUrl } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
-  if (docuraUrl.startsWith("[")) assert.ok(text.includes("Yakında"));
-  else assert.ok(html.includes(`href="${docuraUrl}"`));
+  assert.ok(html.includes(`href="${docuraUrl}"`));
 });
 
 test("iletişim bağlantısı yalnızca gerçek e-postayla üretilir", () => {
@@ -82,7 +81,8 @@ test("yayın kilidi eksik şirket ve yasal bilgide durur", (t) => {
     writeFileSync(join(dir, "content/tr/legal.json"), JSON.stringify(legal));
     return spawnSync(process.execPath, [resolve("scripts/check-publish.mjs")], { cwd: dir, encoding: "utf8" });
   };
-  assert.equal(check({ email: "a@example.com", docuraUrl: "[DOLDURULACAK]" }, { terms: {} }).status, 0);
+  assert.equal(check({ email: "a@example.com", docuraUrl: "https://example.com" }, { terms: {} }).status, 0);
+  assert.match(check({ docuraUrl: "https://docura.com.tr" }, { terms: {} }).stderr, /company\.json: docuraUrl/);
   const blank = check({ email: " " }, { terms: {} });
   assert.equal(blank.status, 1);
   assert.match(blank.stderr, /company\.json: email/);

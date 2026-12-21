@@ -18,7 +18,7 @@ Pages üzerindedir. Ziyaretçi şirkete yalnızca e-posta ile ulaşır. Bu olgul
 4. **TTK m. 1524.** Şirket bağımsız denetime tabi mi; internet sitesinin tescili ve bilgi toplumu hizmetleri bölümü
    gerekiyor mu?
 5. **VERBİS.** Kayıt yükümlülüğü ya da istisna durumu nedir?
-6. **Saklama süreleri.** Aydınlatma metnindeki e-posta saklama süreleri uygun mu?
+6. **Saklama süreleri.** Aydınlatma metnindeki 2 yıllık e-posta saklama süresi uygun mu?
 7. **Sorumluluk sınırı.** Kullanım koşullarının 5. maddesi TBK m. 115 ve tüketici mevzuatı karşısında geçerli mi?
 8. **Marka.** "Probelex" ve "Docura" için tescil araştırması yapılmadı. Kullanım koşullarının 3. maddesindeki ifade bu
    durumda uygun mu; başvuru hangi sınıflarda yapılmalı?
@@ -77,7 +77,7 @@ yapılır. Kişisel verileriniz satılmaz ve pazarlama amacıyla üçüncü kiş
 
 ### 6. Saklama süresi
 
-İletişim kayıtları, talebinizin sonuçlanmasından itibaren [ÖNERİ: 2 yıl] süreyle saklanır. Bir sözleşme ilişkisine veya
+İletişim kayıtları, talebinizin sonuçlanmasından itibaren 2 yıl süreyle saklanır. Bir sözleşme ilişkisine veya
 uyuşmazlığa konu olan kayıtlar, ilgili zamanaşımı süresince saklanabilir. Süre dolduğunda veriler silinir, yok edilir
 veya anonim hale getirilir. Barındırma hizmetinin tuttuğu ziyaret kayıtlarının süresi, hizmet sağlayıcısı tarafından
 belirlenir.
@@ -189,6 +189,8 @@ Tüketicilerin ve yetki sözleşmesi yapamayacak kişilerin kanundan doğan baş
 ---
 
 ## 4. Şirket Bilgileri (`/company-information`)
+
+Güncelleme tarihi: [DOLDURULACAK]
 
 Bu sayfa, 6102 sayılı Türk Ticaret Kanunu'nun 39. maddesi ve 5651 sayılı Kanun'un 3. maddesi kapsamındaki tanıtıcı
 bilgileri içerir.

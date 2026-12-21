@@ -85,7 +85,7 @@
       {
         "heading": "6. Saklama süresi",
         "blocks": [
-          "İletişim kayıtları, talebinizin sonuçlanmasından itibaren [ÖNERİ: 2 yıl] süreyle saklanır. Bir sözleşme ilişkisine veya uyuşmazlığa konu olan kayıtlar, ilgili zamanaşımı süresince saklanabilir. Süre dolduğunda veriler silinir, yok edilir veya anonim hale getirilir. Barındırma hizmetinin tuttuğu ziyaret kayıtlarının süresi, hizmet sağlayıcısı tarafından belirlenir."
+          "İletişim kayıtları, talebinizin sonuçlanmasından itibaren 2 yıl süreyle saklanır. Bir sözleşme ilişkisine veya uyuşmazlığa konu olan kayıtlar, ilgili zamanaşımı süresince saklanabilir. Süre dolduğunda veriler silinir, yok edilir veya anonim hale getirilir. Barındırma hizmetinin tuttuğu ziyaret kayıtlarının süresi, hizmet sağlayıcısı tarafından belirlenir."
         ]
       },
       {
@@ -215,6 +215,7 @@
     "title": "Şirket Bilgileri",
     "description": "Docura'yı geliştiren Probelex'in ticaret unvanı, merkez adresi, ticaret sicili, MERSİS ve iletişim bilgileri.",
     "heading": "Şirket Bilgileri",
+    "effectiveDate": "Güncelleme tarihi: [DOLDURULACAK]",
     "sections": [
       {
         "blocks": [

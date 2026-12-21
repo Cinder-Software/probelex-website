@@ -45,7 +45,6 @@ Ana sayfa:
 1. Giriş: "Titiz işler için yazılım". "Titiz" sözcüğünün altı kırmızı kalemle çizilir. Alt satır: "Probelex, Docura'yı
    geliştiren yazılım şirketidir."
 2. Docura (`#products`): kısa açıklama, ürün sitesine bağlantı, kırmızı kalemle işaretlenmiş kurgu dilekçe taslağı.
-   Docura'nın sitesi yayında değilse bağlantı yerine "Yakında" yazar.
 3. Kapanış (koyu zemin): "Son söz sizde." ve iletişim bağlantısı.
 
 Hakkımızda: ne yapıyoruz; nasıl çalışıyoruz (son söz kullanıcıda, veri titizlikle korunur); kâğıda kabartma basılı

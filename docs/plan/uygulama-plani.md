@@ -28,7 +28,7 @@ yazılmaz. Dört yasal sayfa tek bileşenden üretilir. Testler derlenmiş `out/
 1. `SITE_URL` repo değişkeni boşken: site `https://probelex.com` ile derlenir, çökmez (Görev 1).
 2. `[DOLDURULACAK]` kalmış şirket ya da yasal metin: yayın iş akışı durur (Görev 5).
 3. E-posta henüz yokken: `mailto:[DOLDURULACAK]` bağlantısı üretilmez (Görev 4).
-4. Docura adresi yokken: kırık bağlantı yerine "Yakında" yazar (Görev 3).
+4. Docura adresi kesinleşmeden yayın: kilit durdurur (Görev 5).
 5. 360 px genişlik ve hareket azaltma: yatay taşma olmaz, kalem izi çizilmiş halde görünür (Görev 3).
 
 ## Dosyalar
@@ -144,8 +144,7 @@ test("ana sayfa içeriği", () => {
   assert.ok(html.includes('id="products"'));
   assert.ok(!text.includes("Hukukçular için yazılım"));
   const { docuraUrl } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
-  if (docuraUrl.startsWith("[")) assert.ok(text.includes("Yakında"));
-  else assert.ok(html.includes(`href="${docuraUrl}"`));
+  assert.ok(html.includes(`href="${docuraUrl}"`));
 });
 ```
 
@@ -213,7 +212,7 @@ test("site çerez ve yerel depolama kullanmaz", () => {
 - [ ] **Adım 3:** Metinleri `docs/legal/yasal-metinler-taslak.md`'den aynen `legal.json`'a taşı; şirket alanlarını `{legalName}` gibi
   yer tutucuya çevir. Avukata sorular bölümü siteye girmez. Tablolar dar ekranda kendi kutusunda kayar.
 - [ ] **Adım 4:** `scripts/check-publish.mjs`: `company.json` ve `legal.json` içinde `[DOLDURULACAK` veya `[ÖNERİ` varsa anahtarları yazar,
-  1 ile çıkar. `docuraUrl` muaftır. `package.json`'a `"check:publish"`, `deploy.yml`'de `npm ci` sonrasına
+  1 ile çıkar. Kaydı alınmamış Docura adresini de durdurur. `package.json`'a `"check:publish"`, `deploy.yml`'de `npm ci` sonrasına
   `npm run check:publish`, derleme sonrasına `npm test` ekle.
 - [ ] **Adım 5:** `npm run check:publish`. Beklenen: şu an çıkış kodu 1 ve eksik alan listesi.
 - [ ] **Adım 6:** Lint, derleme, test (PASS), `seo-reviewer`. Commit: `feat: yasal sayfalar ve yayın kilidi`.
@@ -222,13 +221,13 @@ test("site çerez ve yerel depolama kullanmaz", () => {
 
 **Dosyalar:** Yeni: `app/about/stamp.jpg`. Değişir: `app/about/page.tsx`, `content/tr/site.json`, `docs/brand/brand-guidelines.md`.
 
-- [ ] **Adım 1:** fal.ai maliyetini hesapla ve kullanıcıya sor; onay gelmeden üretme.
-- [ ] **Adım 2:** `public/brand/probelex-mark.png` girdi verilerek üç aday üret: beyaz pamuklu kâğıda mürekkepsiz kabartma, yandan yumuşak
+- [x] **Adım 1:** fal.ai maliyetini hesapla ve kullanıcıya sor; onay gelmeden üretme.
+- [x] **Adım 2:** `public/brand/probelex-mark.png` girdi verilerek üç aday üret: beyaz pamuklu kâğıda mürekkepsiz kabartma, yandan yumuşak
   ışık, insan ve yazı yok. Adaylar scratchpad'e iner, repoya girmez.
-- [ ] **Adım 3:** İşaretin biçimini özgün logoyla karşılaştır; bozuk adayı ele. Kullanıcı seçer.
-- [ ] **Adım 4:** Seçileni en fazla 1600 px ve 200 KB olacak şekilde küçült, `next/image` statik import ile ekle (basePath'i kendisi
+- [x] **Adım 3:** İşaretin biçimini özgün logoyla karşılaştır; bozuk adayı ele. Kullanıcı seçer.
+- [x] **Adım 4:** Seçileni en fazla 1600 px ve 200 KB olacak şekilde küçült, `next/image` statik import ile ekle (basePath'i kendisi
   çözer), Türkçe `alt` ver, marka rehberine kabartma istisnasını yaz.
-- [ ] **Adım 5:** Lint, derleme, test, `seo-reviewer`. Commit: `feat: hakkımızda görseli`.
+- [x] **Adım 5:** Lint, derleme, test, `seo-reviewer`. Commit: `feat: hakkımızda görseli`.
 
 ### Görev 7: Yayın öncesi denetim
 
