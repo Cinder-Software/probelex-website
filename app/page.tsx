@@ -5,9 +5,6 @@ import { company, isFilled, site } from "@/lib/site";
 const { hero, docura, closing } = site.home;
 const { document } = docura;
 
-// Dikey dolgu, satır yüksekliğini bozmadan dokunma alanını 44 px'e çıkarır.
-const linkClass = "py-3 underline decoration-1 underline-offset-[5px] hover:decoration-2";
-
 export default function Home() {
   return (
     <main id="content" className="overflow-x-clip">
@@ -26,7 +23,7 @@ export default function Home() {
             <p className="mt-4.5 max-w-[27em]">{docura.lead}</p>
             <p className="mt-4.5">
               {isFilled(company.docuraUrl) ? (
-                <a href={company.docuraUrl} className={`text-red-pen ${linkClass}`}>
+                <a href={company.docuraUrl} className="text-link text-red-pen">
                   {docura.action}
                 </a>
               ) : (
@@ -63,7 +60,7 @@ export default function Home() {
           </h2>
           <p className="max-w-[22em] text-ink-muted">
             {closing.lead}{" "}
-            <Link href="/contact" className={`text-red-pen-on-ink ${linkClass}`}>
+            <Link href="/contact" className="text-link text-red-pen-on-ink">
               {closing.action}
             </Link>
             .

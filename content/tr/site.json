@@ -72,6 +72,36 @@
       "action": "bize yazın"
     }
   },
+  "about": {
+    "title": "Hakkımızda",
+    "description": "Probelex, hata payı düşük işler için yazılım geliştirir. Docura'yı geliştiren şirketin ne yaptığını ve nasıl çalıştığını okuyun.",
+    "heading": "Yazılımı titizlikle geliştiriyoruz",
+    "sections": [
+      {
+        "heading": "Ne yapıyoruz",
+        "body": "Probelex, hata payı düşük işler için yazılım geliştirir. Ürünümüz Docura, avukatların dosya, belge ve içtihat çalışmasını tek yerde toplar."
+      },
+      {
+        "heading": "Son söz kullanıcıda",
+        "body": "Yazılım hazırlar, önerir ve eksikleri gösterir. Kararı kullanan kişi verir."
+      },
+      {
+        "heading": "Veri titizlik ister",
+        "body": "Hangi verinin neden işlendiğini açıkça yazar, gerekmeyeni istemeyiz."
+      }
+    ],
+    "companyInformation": {
+      "lead": "Unvan, merkez ve sicil bilgileri:",
+      "action": "Şirket Bilgileri"
+    }
+  },
+  "contact": {
+    "title": "İletişim",
+    "description": "Sorularınız ve iş birliği için Probelex'e yazın. Docura'yı geliştiren şirketin e-posta adresi ve açık adresi bu sayfada.",
+    "heading": "Bize yazın",
+    "emailLabel": "E-posta",
+    "addressLabel": "Adres"
+  },
   "notFound": {
     "heading": "Sayfa bulunamadı",
     "lead": "Aradığınız sayfa kaldırılmış ya da adres yanlış yazılmış olabilir.",

@@ -163,7 +163,7 @@ test("ana sayfa içeriği", () => {
 **Dosyalar:** Yeni: `app/about/page.tsx`, `app/contact/page.tsx`. Değişir: `content/tr/site.json`, `app/sitemap.ts`,
 `scripts/site.test.mjs`.
 
-- [ ] **Adım 1:** `pages` dizisine `"/about/"` ve `"/contact/"` ekle; testi yaz:
+- [x] **Adım 1:** `pages` dizisine `"/about/"` ve `"/contact/"` ekle; testi yaz:
 
 ```js
 test("iletişim bağlantısı yalnızca gerçek e-postayla üretilir", () => {
@@ -174,15 +174,15 @@ test("iletişim bağlantısı yalnızca gerçek e-postayla üretilir", () => {
 });
 ```
 
-- [ ] **Adım 2:** Derle ve testi çalıştır. Beklenen: FAIL (dosya yok).
-- [ ] **Adım 3:** Hakkımızda metni, `content/tr/site.json`:
+- [x] **Adım 2:** Derle ve testi çalıştır. Beklenen: FAIL (dosya yok).
+- [x] **Adım 3:** Hakkımızda metni, `content/tr/site.json`:
   - Başlık: "Yazılımı titizlikle geliştiriyoruz"
   - Ne yapıyoruz: "Probelex, hata payı düşük işler için yazılım geliştirir. Ürünümüz Docura, avukatların dosya, belge ve içtihat
     çalışmasını tek yerde toplar."
   - Son söz kullanıcıda: "Yazılım hazırlar, önerir ve eksikleri gösterir. Kararı kullanan kişi verir."
   - Veri titizlik ister: "Hangi verinin neden işlendiğini açıkça yazar, gerekmeyeni istemeyiz."
   - Son satırda Şirket Bilgileri bağlantısı.
-- [ ] **Adım 4:** İletişim: başlık "Bize yazın", e-posta ve adres. `isFilled(company.email)` değilse e-posta düz metin görünür.
+- [x] **Adım 4:** İletişim: başlık "Bize yazın", e-posta ve adres. `isFilled(company.email)` değilse e-posta düz metin görünür.
 - [ ] **Adım 5:** Lint, derleme, test (PASS), `seo-reviewer`. Commit: `feat: hakkımızda ve iletişim sayfaları`.
 
 ### Görev 5: Yasal sayfalar ve yayın kilidi

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
 export const page = (path) => readFileSync(`out${path}index.html`, "utf8");
-const pages = ["/"]; // her sayfa görevi kendi rotasını ekler
+const pages = ["/", "/about/", "/contact/"]; // her sayfa görevi kendi rotasını ekler
 
 for (const path of pages) {
   test(`${path} temel SEO etiketleri`, () => {
@@ -39,4 +39,11 @@ test("ana sayfa içeriği", () => {
   const { docuraUrl } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
   if (docuraUrl.startsWith("[")) assert.ok(text.includes("Yakında"));
   else assert.ok(html.includes(`href="${docuraUrl}"`));
+});
+
+test("iletişim bağlantısı yalnızca gerçek e-postayla üretilir", () => {
+  const { email } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
+  const html = page("/contact/");
+  assert.ok(!html.includes("mailto:["));
+  if (!email.startsWith("[")) assert.ok(html.includes(`href="mailto:${email}"`));
 });

@@ -45,6 +45,11 @@
   }
 }
 
+/* Dikey dolgu, satır yüksekliğini bozmadan dokunma alanını 44 px'e çıkarır. */
+@utility text-link {
+  @apply py-3 underline decoration-1 underline-offset-[5px] hover:decoration-2;
+}
+
 body {
   background: #ffffff;
   color: var(--color-ink);
