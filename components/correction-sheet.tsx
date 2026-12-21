@@ -10,7 +10,9 @@ export function CorrectionSheet({ corrections, className = "" }: { corrections: 
     <div
       className={`corrections rotate-[1.6deg] bg-white px-7 pb-11 pt-10 font-serif text-[1.3125rem] font-medium leading-8 shadow-sheet sm:px-14 sm:pb-18 sm:pt-16 sm:text-3xl sm:leading-11 ${className}`}
     >
-      <LogoMark label={site.logoLabel} className="h-9 w-auto" />
+      <div aria-hidden="true">
+        <LogoMark label={site.logoLabel} className="h-9 w-auto" />
+      </div>
       {corrections.map(({ text, wrong, right }) => (
         <p key={text} className="mt-11 sm:mt-12">
           {text}{" "}

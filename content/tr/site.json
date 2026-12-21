@@ -1,7 +1,7 @@
 {
   "name": "Probelex",
   "title": "Probelex | Titiz işler için yazılım",
-  "description": "Probelex, Docura'yı geliştiren yazılım şirketidir.",
+  "description": "Probelex, hata payı düşük işler için yazılım geliştirir. Avukatların dosya, belge ve takvim işlerini toplayan Docura'nın sahibidir.",
   "logoLabel": "Probelex",
   "skipLink": "İçeriğe geç",
   "nav": {
@@ -134,7 +134,7 @@
     "sections": [
       {
         "heading": "Ne yapıyoruz",
-        "body": "Probelex, hata payı düşük işler için yazılım geliştirir. Ürünümüz Docura, avukatların dosya, belge ve içtihat çalışmasını tek yerde toplar."
+        "body": "Probelex, hata payı düşük işler için yazılım geliştirir. Ürünümüz Docura, avukatların dosya, belge ve takvim işlerini tek yerde toplar."
       },
       {
         "heading": "Son söz kullanıcıda",

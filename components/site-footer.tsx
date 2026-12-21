@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { EmailLink } from "@/components/email-link";
+import { ContactLink } from "@/components/contact-link";
 import { Logo } from "@/components/logo";
 import { company, site } from "@/lib/site";
 
@@ -37,12 +37,14 @@ export function SiteFooter() {
               <div className="py-2.5">
                 <dt className="inline">{contact.emailLabel}: </dt>
                 <dd className="inline">
-                  <EmailLink className="py-3 underline underline-offset-4 hover:text-white" />
+                  <ContactLink field="email" className="py-3 underline underline-offset-4 hover:text-white" />
                 </dd>
               </div>
               <div className="py-2.5">
                 <dt className="inline">{contact.phoneLabel}: </dt>
-                <dd className="inline">{company.phone}</dd>
+                <dd className="inline">
+                  <ContactLink field="phone" className="py-3 underline underline-offset-4 hover:text-white" />
+                </dd>
               </div>
               <div className="py-2.5">
                 <dt className="inline">{contact.addressLabel}: </dt>

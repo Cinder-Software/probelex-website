@@ -1,4 +1,4 @@
-import { EmailLink } from "@/components/email-link";
+import { ContactLink } from "@/components/contact-link";
 import { PenMark } from "@/components/pen-mark";
 import { company, pageMetadata, site } from "@/lib/site";
 
@@ -7,8 +7,8 @@ const { contact } = site;
 export const metadata = pageMetadata("/contact/", contact);
 
 const rows = [
-  { label: contact.emailLabel, value: <EmailLink className="text-link text-red-pen" /> },
-  { label: contact.phoneLabel, value: company.phone },
+  { label: contact.emailLabel, value: <ContactLink field="email" className="text-link text-red-pen" /> },
+  { label: contact.phoneLabel, value: <ContactLink field="phone" className="text-link text-red-pen" /> },
   { label: contact.addressLabel, value: company.address },
 ];
 
