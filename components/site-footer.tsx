@@ -60,7 +60,6 @@ export function SiteFooter() {
           <p>
             {footer.copyright} {company.legalName}
           </p>
-          <p>{footer.hostNote}</p>
           <p>{footer.cookieNote}</p>
         </div>
       </div>

@@ -22,8 +22,7 @@ Sitede şu an yer tutucu görünen bilgiler. `npm run check:publish` eksikleri l
 
 `content/tr/company.json`:
 
-- [ ] `legalName`, `address`, `tradeRegistry`, `capital`: resmi şirket bilgileri.
-- [ ] `managers`: yönetici adları; avukata sorulan 3. soruya bağlı.
+- [ ] `legalName`, `address`, `tradeRegistry`: resmi şirket bilgileri.
 - [ ] `email`, `phone`: iletişim bilgileri.
 - [ ] `docuraUrl`: geçici değer `https://docura.com.tr`. Alan adı 2026-12-21'de kayıtlı değildi; `docura.com` başkasına
   ait görünüyor. Adres kesinleşince değeri yaz, `scripts/check-publish.mjs` içindeki denetimi sil.

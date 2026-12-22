@@ -36,9 +36,8 @@ test("alt bilgi iletişim ve unvan gösterir", () => {
   for (const text of [phone, address, `© 2026 ${legalName}`]) assert.ok(footer.includes(text), text);
 });
 
-test("yer sağlayıcı ana sayfada, şirket bilgileri iletişim başlığında", () => {
+test("şirket bilgileri iletişim başlığında", () => {
   const footer = page("/").match(/<footer.*<\/footer>/s)[0];
-  assert.ok(footer.includes("Yer sağlayıcı: GitHub, Inc."));
   assert.ok(footer.indexOf('/company-information/"') > footer.indexOf(">İletişim</h2>"));
   assert.ok(page("/contact/").match(/<main.*<\/main>/s)[0].includes('/company-information/"'));
 });

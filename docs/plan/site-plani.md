@@ -40,7 +40,7 @@ Ortak:
 
 - Üst menü: logo, Hakkımızda, Ürünler ve "Bize Yazın" düğmesi (`/contact`). Hepsi sayfa açar; üst menüye bölüme kaydıran
   bağlantı konmaz. Hep görünür; aşağı kayarken küçülür. Dar ekranda bağlantılar "Menü" düğmesinden açılır.
-- Alt bilgi (koyu zemin): logo; Şirket, Yasal ve İletişim sütunları; ticaret unvanı, yer sağlayıcı ve çerez notu. Şirket
+- Alt bilgi (koyu zemin): logo; Şirket, Yasal ve İletişim sütunları; ticaret unvanı ve çerez notu. Şirket
   Bilgileri bağlantısı İletişim sütunundadır (5651 yönetmeliği m. 5).
 
 Ana sayfa:
@@ -66,7 +66,7 @@ Yasal sayfalar: tek metin düzeni, güncelleme tarihi, bölüm başlıkları. Me
   hukuki sebep, saklama, yurt dışına aktarım, m. 11 hakları ve başvuru yolu.
 - Çerez Politikası: sitenin çerez kullanmadığı. Yayından önce tarayıcıda doğrulanır.
 - Kullanım Koşulları: fikri haklar, sorumluluk sınırı, dış bağlantılar, uygulanacak hukuk.
-- Şirket Bilgileri: unvan, merkez, ticaret sicil no, sermaye, yöneticiler, iletişim. Bilinmeyen alan
+- Şirket Bilgileri: unvan, merkez, ticaret sicil no, iletişim. Bilinmeyen alan
   `[DOLDURULACAK]` kalır.
 
 ## Görsel yön
@@ -118,5 +118,5 @@ Değerlendirilen yönler:
   Politikası'nda yazar. Koyu tema lacivert kaldı, tonların arası açıldı (Taslak E ve F).
 - 2026-12-22: Üst menüye aydınger zemin, girişteki kabartmaya fareyi izleyen ışık eklendi. Cam kart ve Liquid Glass
   kullanılmaz: düz zeminde fark edilmez ve kâğıt diliyle çelişir.
-- 2026-12-22: Şirket bilgileri yasal olarak gerekenlerle sınırlandı: unvan, merkez, sicil no, sermaye, yöneticiler,
-  e-posta, telefon ve yer sağlayıcı (TTK m. 39/2; 5651 sayılı Kanun m. 3 ve yönetmeliğinin 5. maddesi).
+- 2026-12-22: Şirket bilgileri unvan, merkez, sicil no, e-posta ve telefonla sınırlandı. Sermaye, yönetici adları ve yer
+  sağlayıcı şirketin kararıyla çıktı; TTK m. 39/2 ve 5651 yönetmeliği m. 5 açısından avukata soruldu (9. soru).

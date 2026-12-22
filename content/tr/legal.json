@@ -211,13 +211,13 @@
   },
   "companyInformation": {
     "title": "Şirket Bilgileri",
-    "description": "Docura'yı geliştiren Probelex'in ticaret unvanı, merkez adresi, ticaret sicili, sermaye ve iletişim bilgileri.",
+    "description": "Docura'yı geliştiren Probelex'in ticaret unvanı, merkez adresi, ticaret sicili ve iletişim bilgileri.",
     "heading": "Şirket Bilgileri",
     "effectiveDate": "Güncelleme tarihi: [DOLDURULACAK]",
     "sections": [
       {
         "blocks": [
-          "Bu sayfa, 6102 sayılı Türk Ticaret Kanunu'nun 39. maddesi ve 5651 sayılı Kanun'un 3. maddesi kapsamındaki tanıtıcı bilgileri içerir.",
+          "Bu sayfa, şirketin tanıtıcı bilgilerini içerir.",
           {
             "table": {
               "head": [
@@ -238,24 +238,12 @@
                   "{tradeRegistry}"
                 ],
                 [
-                  "Sermaye (taahhüt edilen ve ödenen)",
-                  "{capital}"
-                ],
-                [
-                  "Yöneticiler",
-                  "{managers}"
-                ],
-                [
                   "E-posta",
                   "{email}"
                 ],
                 [
                   "Telefon",
                   "{phone}"
-                ],
-                [
-                  "Yer sağlayıcı",
-                  "GitHub, Inc. (GitHub Pages)"
                 ]
               ]
             }

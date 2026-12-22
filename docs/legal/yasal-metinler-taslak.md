@@ -22,10 +22,11 @@ Pages üzerindedir. Ziyaretçi şirkete yalnızca e-posta ile ulaşır. Bu olgul
 7. **Sorumluluk sınırı.** Kullanım koşullarının 5. maddesi TBK m. 115 ve tüketici mevzuatı karşısında geçerli mi?
 8. **Marka.** "Probelex" ve "Docura" için tescil araştırması yapılmadı. Kullanım koşullarının 3. maddesindeki ifade bu
    durumda uygun mu; başvuru hangi sınıflarda yapılmalı?
-9. **Kısaltılan bilgiler (2026-12-22).** Sitede yalnızca TTK m. 39/2 ile İnternet Ortamında Yapılan Yayınların
-   Düzenlenmesine Dair Usul ve Esaslar Hakkında Yönetmelik m. 5'in saydığı bilgiler bırakıldı. Şirket türü, MERSİS, vergi
-   ve KEP bilgisi, e-posta sağlayıcısının adı, aktarımın m. 9 dayanağı ve yetkili mahkemenin yeri metinden çıktı. Eksik
-   kalan zorunlu bilgi var mı?
+9. **Kısaltılan bilgiler (2026-12-22).** Şirketin kararıyla sitede yalnızca unvan, merkez, sicil no, e-posta ve telefon
+   kaldı. Şirket türü, MERSİS, vergi, KEP, sermaye, yönetici adları, yer sağlayıcı, e-posta sağlayıcısının adı, aktarımın
+   m. 9 dayanağı ve yetkili mahkemenin yeri çıktı. TTK m. 39/2 sermaye ile yönetici adlarını, İnternet Ortamında Yapılan
+   Yayınların Düzenlenmesine Dair Usul ve Esaslar Hakkında Yönetmelik m. 5 sorumlu kişiler ile yer sağlayıcıyı sayar.
+   Bizim için zorunlu olan ve geri konması gereken var mı?
 
 ---
 
@@ -193,16 +194,12 @@ kanuna göre belirlenir.
 
 Güncelleme tarihi: [DOLDURULACAK]
 
-Bu sayfa, 6102 sayılı Türk Ticaret Kanunu'nun 39. maddesi ve 5651 sayılı Kanun'un 3. maddesi kapsamındaki tanıtıcı
-bilgileri içerir.
+Bu sayfa, şirketin tanıtıcı bilgilerini içerir.
 
 | Alan | Bilgi |
 | --- | --- |
 | Ticaret unvanı | [DOLDURULACAK] |
 | Merkez adresi | [DOLDURULACAK] |
 | Ticaret sicili müdürlüğü ve sicil no | [DOLDURULACAK] |
-| Sermaye (taahhüt edilen ve ödenen) | [DOLDURULACAK] |
-| Yöneticiler | [DOLDURULACAK: 3. sorunun yanıtına göre] |
 | E-posta | [DOLDURULACAK] |
 | Telefon | [DOLDURULACAK] |
-| Yer sağlayıcı | GitHub, Inc. (GitHub Pages) |
