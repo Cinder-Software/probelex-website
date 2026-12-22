@@ -22,6 +22,10 @@ Pages üzerindedir. Ziyaretçi şirkete yalnızca e-posta ile ulaşır. Bu olgul
 7. **Sorumluluk sınırı.** Kullanım koşullarının 5. maddesi TBK m. 115 ve tüketici mevzuatı karşısında geçerli mi?
 8. **Marka.** "Probelex" ve "Docura" için tescil araştırması yapılmadı. Kullanım koşullarının 3. maddesindeki ifade bu
    durumda uygun mu; başvuru hangi sınıflarda yapılmalı?
+9. **Kısaltılan bilgiler (2026-12-22).** Sitede yalnızca TTK m. 39/2 ile İnternet Ortamında Yapılan Yayınların
+   Düzenlenmesine Dair Usul ve Esaslar Hakkında Yönetmelik m. 5'in saydığı bilgiler bırakıldı. Şirket türü, MERSİS, vergi
+   ve KEP bilgisi, e-posta sağlayıcısının adı, aktarımın m. 9 dayanağı ve yetkili mahkemenin yeri metinden çıktı. Eksik
+   kalan zorunlu bilgi var mı?
 
 ---
 
@@ -37,9 +41,7 @@ Yürürlük tarihi: [DOLDURULACAK]
 [DOLDURULACAK: ticaret unvanı] ("Şirket") tarafından aşağıda açıklanan kapsamda işlenmektedir.
 
 - Adres: [DOLDURULACAK]
-- MERSİS no: [DOLDURULACAK]
 - E-posta: [DOLDURULACAK]
-- KEP: [DOLDURULACAK]
 
 ### 2. Kapsam
 
@@ -69,11 +71,10 @@ Kişisel verileriniz, yukarıdaki amaçlarla sınırlı olarak şu alıcılara a
 
 - Site'nin barındırma hizmetini sunan GitHub, Inc. (Amerika Birleşik Devletleri): ziyaret kaydı. Bu kayıtlar GitHub
   tarafından güvenlik amacıyla tutulur; Şirket'in kayıtlara erişimi yoktur.
-- E-posta hizmeti sağlayıcısı [DOLDURULACAK: unvan ve ülke]: iletişim bilgileri ve ileti içeriği.
+- E-posta hizmeti sağlayıcımız: iletişim bilgileri ve ileti içeriği.
 - Kanunen yetkili kamu kurum ve kuruluşları: talep edilen ve mevzuatın gerektirdiği bilgiler.
 
-Yurt dışına aktarım, Kanun'un 9. maddesine uygun olarak [DOLDURULACAK: avukatın belirleyeceği dayanak] çerçevesinde
-yapılır. Kişisel verileriniz satılmaz ve pazarlama amacıyla üçüncü kişilerle paylaşılmaz.
+Yurt dışına aktarım, Kanun'un 9. maddesindeki şartlara uygun olarak yapılır. Kişisel verileriniz satılmaz ve pazarlama amacıyla üçüncü kişilerle paylaşılmaz.
 
 ### 6. Saklama süresi
 
@@ -183,8 +184,8 @@ Site'den bağlantı verilen ve Şirket'e ait olmayan internet sitelerinin içeri
 
 ### 8. Uygulanacak hukuk ve yetki
 
-Bu koşullara Türk hukuku uygulanır. Uyuşmazlıklarda [DOLDURULACAK: yer] mahkemeleri ve icra daireleri yetkilidir.
-Tüketicilerin ve yetki sözleşmesi yapamayacak kişilerin kanundan doğan başvuru hakları saklıdır.
+Bu koşullara Türk hukuku uygulanır. Uyuşmazlıklarda yetkili mahkeme ve icra dairesi
+kanuna göre belirlenir.
 
 ---
 
@@ -198,14 +199,10 @@ bilgileri içerir.
 | Alan | Bilgi |
 | --- | --- |
 | Ticaret unvanı | [DOLDURULACAK] |
-| Şirket türü | [DOLDURULACAK] |
 | Merkez adresi | [DOLDURULACAK] |
 | Ticaret sicili müdürlüğü ve sicil no | [DOLDURULACAK] |
-| MERSİS no | [DOLDURULACAK] |
-| Vergi dairesi ve vergi no | [DOLDURULACAK] |
 | Sermaye (taahhüt edilen ve ödenen) | [DOLDURULACAK] |
 | Yöneticiler | [DOLDURULACAK: 3. sorunun yanıtına göre] |
 | E-posta | [DOLDURULACAK] |
 | Telefon | [DOLDURULACAK] |
-| KEP | [DOLDURULACAK] |
 | Yer sağlayıcı | GitHub, Inc. (GitHub Pages) |

@@ -51,15 +51,16 @@ export function SiteFooter() {
                 <dd className="inline">{company.address}</dd>
               </div>
             </dl>
+            <Link href={nav.companyInformation.href} className="flex min-h-11 items-center underline-offset-4 hover:text-white hover:underline">
+              {nav.companyInformation.label}
+            </Link>
           </div>
         </div>
         <div className="mt-12 flex flex-wrap gap-x-10 gap-y-3 border-t border-line-on-ink pt-7 min-[860px]:mt-16">
           <p>
             {footer.copyright} {company.legalName}
           </p>
-          <p>
-            {footer.mersisLabel}: {company.mersis}
-          </p>
+          <p>{footer.hostNote}</p>
           <p>{footer.cookieNote}</p>
         </div>
       </div>

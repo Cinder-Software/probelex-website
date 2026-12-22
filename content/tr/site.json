@@ -34,15 +34,15 @@
       {
         "href": "/terms",
         "label": "Kullanım Koşulları"
-      },
-      {
-        "href": "/company-information",
-        "label": "Şirket Bilgileri"
       }
     ],
     "home": {
       "href": "/",
       "label": "Ana Sayfa"
+    },
+    "companyInformation": {
+      "href": "/company-information",
+      "label": "Şirket Bilgileri"
     }
   },
   "theme": {
@@ -165,7 +165,7 @@
     "legalHeading": "Yasal",
     "contactHeading": "İletişim",
     "copyright": "© 2026",
-    "mersisLabel": "MERSİS",
-    "cookieNote": "Bu site çerez kullanmaz."
+    "cookieNote": "Bu site çerez kullanmaz.",
+    "hostNote": "Yer sağlayıcı: GitHub, Inc."
   }
 }

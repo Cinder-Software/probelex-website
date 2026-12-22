@@ -1,11 +1,12 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
+import Link from "next/link";
 import { ContactLink } from "@/components/contact-link";
 import { CopyButton } from "@/components/copy-button";
 import { PageTransition } from "@/components/page-transition";
 import { PenMark } from "@/components/pen-mark";
 import { company, isFilled, pageMetadata, site } from "@/lib/site";
 
-const { contact } = site;
+const { contact, nav } = site;
 
 export const metadata = pageMetadata("/contact/", contact);
 
@@ -36,6 +37,12 @@ export default function Contact() {
               {contact.heading} <PenMark variant="closing">{contact.headingMarked}</PenMark>
             </h1>
             <p className="mt-9 max-w-[22em] text-xl leading-8">{contact.lead}</p>
+            <p className="mt-6">
+              <Link href={nav.companyInformation.href} className="text-link press font-semibold">
+                {nav.companyInformation.label}
+                <ArrowRight className="icon-right" />
+              </Link>
+            </p>
           </div>
           <dl className="rounded-brand bg-fog px-7 sm:px-14">
             {rows.map(({ icon: Icon, label, value }) => (

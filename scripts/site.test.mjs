@@ -30,10 +30,17 @@ test("çerçeve bağlantıları", () => {
     assert.ok(html.includes(`href="${base}${href}"`), href);
   assert.ok(html.includes('href="#content"'));
 });
-test("alt bilgi iletişim, unvan ve MERSİS gösterir", () => {
-  const { phone, address, legalName, mersis } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
+test("alt bilgi iletişim ve unvan gösterir", () => {
+  const { phone, address, legalName } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
   const footer = page("/").match(/<footer.*<\/footer>/s)[0].replace(/<!-- -->/g, "");
-  for (const text of [phone, address, `© 2026 ${legalName}`, `MERSİS: ${mersis}`]) assert.ok(footer.includes(text), text);
+  for (const text of [phone, address, `© 2026 ${legalName}`]) assert.ok(footer.includes(text), text);
+});
+
+test("yer sağlayıcı ana sayfada, şirket bilgileri iletişim başlığında", () => {
+  const footer = page("/").match(/<footer.*<\/footer>/s)[0];
+  assert.ok(footer.includes("Yer sağlayıcı: GitHub, Inc."));
+  assert.ok(footer.indexOf('/company-information/"') > footer.indexOf(">İletişim</h2>"));
+  assert.ok(page("/contact/").match(/<main.*<\/main>/s)[0].includes('/company-information/"'));
 });
 
 test("404 ana sayfaya döndürür", () => {

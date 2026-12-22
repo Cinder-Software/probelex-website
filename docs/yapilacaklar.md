@@ -11,7 +11,7 @@
 - [ ] Repo değişkeni `SITE_URL` (Settings → Secrets and variables → Actions → Variables).
 - [ ] E-posta kesinleşince `Organization` JSON-LD'ye iletişim (`app/layout.tsx`).
 - [ ] İki alan adını kaydet: probelex.com ve probelex.com.tr (2026-12-21'de ikisi de kayıtlı değildi).
-- [ ] [Yasal metinler](legal/yasal-metinler-taslak.md): avukat onayı ve belgenin başındaki 8 sorunun yanıtı. Yönetici
+- [ ] [Yasal metinler](legal/yasal-metinler-taslak.md): avukat onayı ve belgenin başındaki 9 sorunun yanıtı. Yönetici
   adları yayımlanacaksa `CLAUDE.md`'deki "gerçek kişi adı girmez" kuralına bu sayfa için istisna eklenir.
 - [ ] Çerez Politikası'ndaki tema seçimi cümlesi (yerel depolama, 2026-12-22): avukat onayı.
 - [ ] Search Console doğrulaması.
@@ -22,12 +22,9 @@ Sitede şu an yer tutucu görünen bilgiler. `npm run check:publish` eksikleri l
 
 `content/tr/company.json`:
 
-- [ ] `legalName`, `companyType`, `address`, `tradeRegistry`, `mersis`, `tax`, `capital`: resmi şirket bilgileri.
+- [ ] `legalName`, `address`, `tradeRegistry`, `capital`: resmi şirket bilgileri.
 - [ ] `managers`: yönetici adları; avukata sorulan 3. soruya bağlı.
-- [ ] `email`, `phone`, `kep`: iletişim bilgileri.
-- [ ] `emailProvider`: e-posta hizmetinin unvanı ve ülkesi.
-- [ ] `transferBasis`: yurt dışına aktarımın KVKK m. 9 dayanağı; avukat belirler.
-- [ ] `court`: yetkili mahkemenin yeri.
+- [ ] `email`, `phone`: iletişim bilgileri.
 - [ ] `docuraUrl`: geçici değer `https://docura.com.tr`. Alan adı 2026-12-21'de kayıtlı değildi; `docura.com` başkasına
   ait görünüyor. Adres kesinleşince değeri yaz, `scripts/check-publish.mjs` içindeki denetimi sil.
 

@@ -12,9 +12,7 @@
           {
             "list": [
               "Adres: {address}",
-              "MERSİS no: {mersis}",
-              "E-posta: {email}",
-              "KEP: {kep}"
+              "E-posta: {email}"
             ]
           }
         ]
@@ -75,11 +73,11 @@
           {
             "list": [
               "Site'nin barındırma hizmetini sunan GitHub, Inc. (Amerika Birleşik Devletleri): ziyaret kaydı. Bu kayıtlar GitHub tarafından güvenlik amacıyla tutulur; Şirket'in kayıtlara erişimi yoktur.",
-              "E-posta hizmeti sağlayıcısı {emailProvider}: iletişim bilgileri ve ileti içeriği.",
+              "E-posta hizmeti sağlayıcımız: iletişim bilgileri ve ileti içeriği.",
               "Kanunen yetkili kamu kurum ve kuruluşları: talep edilen ve mevzuatın gerektirdiği bilgiler."
             ]
           },
-          "Yurt dışına aktarım, Kanun'un 9. maddesine uygun olarak {transferBasis} çerçevesinde yapılır. Kişisel verileriniz satılmaz ve pazarlama amacıyla üçüncü kişilerle paylaşılmaz."
+          "Yurt dışına aktarım, Kanun'un 9. maddesindeki şartlara uygun olarak yapılır. Kişisel verileriniz satılmaz ve pazarlama amacıyla üçüncü kişilerle paylaşılmaz."
         ]
       },
       {
@@ -206,14 +204,14 @@
       {
         "heading": "8. Uygulanacak hukuk ve yetki",
         "blocks": [
-          "Bu koşullara Türk hukuku uygulanır. Uyuşmazlıklarda {court} mahkemeleri ve icra daireleri yetkilidir. Tüketicilerin ve yetki sözleşmesi yapamayacak kişilerin kanundan doğan başvuru hakları saklıdır."
+          "Bu koşullara Türk hukuku uygulanır. Uyuşmazlıklarda yetkili mahkeme ve icra dairesi kanuna göre belirlenir."
         ]
       }
     ]
   },
   "companyInformation": {
     "title": "Şirket Bilgileri",
-    "description": "Docura'yı geliştiren Probelex'in ticaret unvanı, merkez adresi, ticaret sicili, MERSİS ve iletişim bilgileri.",
+    "description": "Docura'yı geliştiren Probelex'in ticaret unvanı, merkez adresi, ticaret sicili, sermaye ve iletişim bilgileri.",
     "heading": "Şirket Bilgileri",
     "effectiveDate": "Güncelleme tarihi: [DOLDURULACAK]",
     "sections": [
@@ -232,24 +230,12 @@
                   "{legalName}"
                 ],
                 [
-                  "Şirket türü",
-                  "{companyType}"
-                ],
-                [
                   "Merkez adresi",
                   "{address}"
                 ],
                 [
                   "Ticaret sicili müdürlüğü ve sicil no",
                   "{tradeRegistry}"
-                ],
-                [
-                  "MERSİS no",
-                  "{mersis}"
-                ],
-                [
-                  "Vergi dairesi ve vergi no",
-                  "{tax}"
                 ],
                 [
                   "Sermaye (taahhüt edilen ve ödenen)",
@@ -266,10 +252,6 @@
                 [
                   "Telefon",
                   "{phone}"
-                ],
-                [
-                  "KEP",
-                  "{kep}"
                 ],
                 [
                   "Yer sağlayıcı",
