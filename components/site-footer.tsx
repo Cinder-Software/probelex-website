@@ -5,7 +5,7 @@ import { company, site } from "@/lib/site";
 
 const { nav, footer, contact } = site;
 const groups = [
-  { label: footer.companyHeading, links: [nav.home, ...nav.pages] },
+  { label: footer.companyHeading, links: [nav.home, ...nav.pages, nav.contact] },
   { label: footer.legalHeading, links: nav.legal },
 ];
 

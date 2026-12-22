@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { CorrectionSheet } from "@/components/correction-sheet";
 import { PageTransition } from "@/components/page-transition";
@@ -30,6 +31,7 @@ export default function About() {
           {about.companyInformation.lead}{" "}
           <Link href="/company-information" className="text-link press text-red-pen">
             {about.companyInformation.action}
+            <ArrowRight className="icon-right" />
           </Link>
         </p>
       </main>

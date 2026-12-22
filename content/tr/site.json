@@ -6,20 +6,22 @@
   "skipLink": "İçeriğe geç",
   "nav": {
     "mainLabel": "Ana menü",
+    "menuLabel": "Menü",
     "pages": [
-      {
-        "href": "/#products",
-        "label": "Ürünler"
-      },
       {
         "href": "/about",
         "label": "Hakkımızda"
       },
       {
-        "href": "/contact",
-        "label": "İletişim"
+        "href": "/products",
+        "label": "Ürünler"
       }
     ],
+    "contact": {
+      "href": "/contact",
+      "label": "İletişim",
+      "action": "Bize Yazın"
+    },
     "legal": [
       {
         "href": "/privacy",
@@ -43,88 +45,50 @@
       "label": "Ana Sayfa"
     }
   },
+  "theme": {
+    "label": "Koyu tema",
+    "hint": "Temayı değiştirmek için köşeyi çevirin"
+  },
   "home": {
     "hero": {
-      "headingMarked": "Titiz",
-      "headingRest": "işler",
-      "headingSecondLine": "için yazılım",
-      "lead": "Probelex, hata payı düşük işler için yazılım geliştirir.",
-      "corrections": [
-        {
-          "text": "Yazılım",
-          "wrong": "karar verir.",
-          "right": "hazırlar."
-        },
-        {
-          "text": "Eksikleri",
-          "wrong": "gizler.",
-          "right": "gösterir."
-        },
-        {
-          "text": "Son söz",
-          "wrong": "yazılımın.",
-          "right": "sizin."
-        }
-      ]
+      "heading": "Titiz işler için yazılım",
+      "lead": "Probelex, hata payı düşük işler için yazılım geliştiren bir şirkettir.",
+      "action": "Şirketi Tanıyın"
     },
-    "why": {
-      "heading": "Küçük hatanın büyük sonucu olur.",
-      "lead": "Bu hataların önemsiz sayılmadığı işler için yazılım geliştiriyoruz.",
-      "items": [
-        {
-          "text": "Yanlış yazılan bir",
-          "marked": "tarih"
-        },
-        {
-          "text": "Boş kalan bir",
-          "marked": "alan"
-        },
-        {
-          "text": "Gözden kaçan bir",
-          "marked": "satır"
-        }
-      ]
+    "company": {
+      "heading": "Hakkımızda",
+      "statement": "Küçük hatanın büyük sonucu olan işler için yazılım geliştiriyoruz.",
+      "lead": "Yanlış bir tarihin, boş kalan bir alanın ya da gözden kaçan bir satırın büyük sonuç doğurduğu işlere odaklanırız. Ürünlerimizi kendi adımızla geliştirir, arkasında dururuz.",
+      "action": "Şirket Hakkında"
     },
-    "how": {
-      "heading": "Nasıl çalışıyoruz",
-      "decision": {
-        "heading": "Son söz kullanıcıda",
-        "body": "Yazılım hazırlar, önerir ve eksikleri gösterir. Kararı kullanan kişi verir.",
-        "draft": "Taslak hazır.",
-        "final": "Kararı siz verin."
-      },
-      "gaps": {
-        "heading": "Eksik, açıkça işaretlenir",
-        "body": "Emin olunmayan bilgi kesinmiş gibi sunulmaz. Tamamlanacak ve kontrol edilecek yerler görünür kalır.",
-        "dateLabel": "Teslim tarihi",
-        "date": "15 Ocak 2027",
-        "ownerLabel": "Sorumlu",
-        "owner": "eksik",
-        "amountLabel": "Tutar",
-        "amount": "kontrol edilmeli"
-      },
-      "data": {
-        "heading": "Veri titizlik ister",
-        "body": "Hangi verinin neden işlendiğini açıkça yazarız, gerekmeyeni istemeyiz.",
-        "facts": [
-          "Bu sitede çerez yok.",
-          "Bu sitede takip aracı yok.",
-          "Bu sitede doldurulacak form yok."
-        ]
-      }
-    },
-    "stampText": "Adımızı, titizlikle yaptığımız işe basarız.",
-    "docura": {
-      "heading": "Ürünümüz: Docura",
+    "products": {
+      "heading": "Ürünler",
+      "name": "Docura",
       "lead": "Avukatların dosya, belge ve takvim işlerini tek yerde toplar.",
-      "action": "Docura'yı inceleyin",
+      "action": "Docura'yı İnceleyin",
       "imageAlt": "Docura takvim ekranı: kurgu duruşma, görüşme ve görevler; yanda yaklaşan süreler."
     },
+    "approach": {
+      "heading": "Yaklaşımımız",
+      "principles": [
+        {
+          "heading": "Son söz kullanıcıda",
+          "body": "Yazılım hazırlar, önerir ve eksikleri gösterir. Kararı kullanan kişi verir."
+        },
+        {
+          "heading": "Eksik, açıkça işaretlenir",
+          "body": "Emin olunmayan bilgi kesinmiş gibi sunulmaz. Kontrol edilecek yerler görünür kalır."
+        },
+        {
+          "heading": "Veri titizlik ister",
+          "body": "Hangi verinin neden işlendiğini açıkça yazarız, gerekmeyeni istemeyiz."
+        }
+      ]
+    },
     "closing": {
-      "heading": "Son söz",
-      "headingMarked": "sizde.",
-      "lead": "Sorularınız ve iş birliği için",
-      "action": "bize yazın"
+      "heading": "Birlikte çalışalım",
+      "lead": "Sorularınız ve iş birliği için e-posta gönderin.",
+      "action": "Bize Yazın"
     }
   },
   "about": {
@@ -166,6 +130,18 @@
         "right": "size bırakırız."
       }
     ]
+  },
+  "products": {
+    "title": "Ürünler",
+    "description": "Probelex'in geliştirdiği yazılımlar. Docura, avukatların dosya, belge ve takvim işlerini tek yerde toplar.",
+    "heading": "Ürünlerimizin arkasında duruyoruz",
+    "lead": "Ürünlerimizi kendi adımızla geliştiririz. İlk ürünümüz Docura.",
+    "docura": {
+      "name": "Docura",
+      "lead": "Avukatların dosya, belge ve takvim işlerini tek yerde toplar.",
+      "action": "Docura'nın Sitesine Git",
+      "imageAlt": "Docura takvim ekranı: kurgu duruşma, görüşme ve görevler; yanda yaklaşan süreler."
+    }
   },
   "contact": {
     "title": "İletişim",

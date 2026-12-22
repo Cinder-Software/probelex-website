@@ -1,3 +1,4 @@
+import { Mail, MapPin, Phone } from "lucide-react";
 import { ContactLink } from "@/components/contact-link";
 import { CopyButton } from "@/components/copy-button";
 import { PageTransition } from "@/components/page-transition";
@@ -10,6 +11,7 @@ export const metadata = pageMetadata("/contact/", contact);
 
 const rows = [
   {
+    icon: Mail,
     label: contact.emailLabel,
     value: (
       <span className="flex items-center justify-between gap-3">
@@ -20,8 +22,8 @@ const rows = [
       </span>
     ),
   },
-  { label: contact.phoneLabel, value: <ContactLink field="phone" className="text-link press text-red-pen" /> },
-  { label: contact.addressLabel, value: company.address },
+  { icon: Phone, label: contact.phoneLabel, value: <ContactLink field="phone" className="text-link press text-red-pen" /> },
+  { icon: MapPin, label: contact.addressLabel, value: company.address },
 ];
 
 export default function Contact() {
@@ -36,9 +38,12 @@ export default function Contact() {
             <p className="mt-9 max-w-[22em] text-xl leading-8">{contact.lead}</p>
           </div>
           <dl className="rounded-brand bg-fog px-7 sm:px-14">
-            {rows.map(({ label, value }) => (
+            {rows.map(({ icon: Icon, label, value }) => (
               <div key={label} className="border-t border-line py-9 first:border-t-0">
-                <dt className="text-small text-lead">{label}</dt>
+                <dt className="flex items-center gap-1.5 text-small text-lead">
+                  <Icon />
+                  {label}
+                </dt>
                 <dd className="mt-2 max-w-[24em] font-serif text-h3 font-medium wrap-anywhere">{value}</dd>
               </div>
             ))}

@@ -55,7 +55,7 @@ function Block({ block, label }: { block: LegalBlock; label: string }) {
     <div role="region" aria-label={label} tabIndex={0} className="slim-scrollbar overflow-x-auto">
       <table role="table" className={`w-full text-left wrap-break-word ${stacked ? "max-sm:block" : ""}`}>
         <thead role="rowgroup" className={stacked ? "max-sm:sr-only" : undefined}>
-          <tr role="row" className="border-b border-ink">
+          <tr role="row" className="border-b border-content">
             {block.table.head.map((cell) => (
               <th key={cell} role="columnheader" scope="col" className="min-w-36 py-3 pr-6 font-semibold">
                 {cell}

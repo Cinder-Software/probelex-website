@@ -8,7 +8,7 @@ import { join, resolve } from "node:path";
 export const page = (path) => readFileSync(`out${path}index.html`, "utf8");
 const legalPages = ["/privacy/", "/cookies/", "/terms/", "/company-information/"];
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://probelex.com";
-const pages = ["/", "/about/", "/contact/", ...legalPages]; // her sayfa görevi kendi rotasını ekler
+const pages = ["/", "/about/", "/products/", "/contact/", ...legalPages]; // her sayfa görevi kendi rotasını ekler
 
 for (const path of pages) {
   test(`${path} temel SEO etiketleri`, () => {
@@ -26,7 +26,7 @@ for (const path of pages) {
 test("çerçeve bağlantıları", () => {
   const html = page("/");
   const base = process.env.PAGES_BASE_PATH ?? ""; // Alan adı bağlanana kadar yayında /probelex-website olur.
-  for (const href of ["/#products", "/about/", "/contact/", "/privacy/", "/cookies/", "/terms/", "/company-information/"])
+  for (const href of ["/about/", "/products/", "/contact/", "/privacy/", "/cookies/", "/terms/", "/company-information/"])
     assert.ok(html.includes(`href="${base}${href}"`), href);
   assert.ok(html.includes('href="#content"'));
 });
@@ -45,12 +45,29 @@ test("ana sayfa içeriği", () => {
   const html = page("/");
   const text = html.replace(/<svg.*?<\/svg>/gs, "").replace(/<[^>]+>/g, "");
   assert.ok(text.includes("Titiz işler için yazılım"));
-  assert.ok(text.includes("Son söz sizde."));
+  assert.ok(text.includes("Birlikte çalışalım"));
   assert.ok(!/avukat|dilekçe/i.test(html.slice(html.indexOf("<main"), html.indexOf('id="products"')))); // hukuk yalnızca Docura bölümünde geçer
   assert.ok(html.includes('id="products"'));
   assert.ok(!text.includes("Hukukçular için yazılım"));
+});
+
+test("ürünler sayfası Docura'nın sitesine bağlanır", () => {
   const { docuraUrl } = JSON.parse(readFileSync("content/tr/company.json", "utf8"));
-  assert.ok(html.includes(`href="${docuraUrl}"`));
+  assert.ok(page("/products/").includes(`href="${docuraUrl}"`));
+});
+
+test("üst menüdeki bağlantılar sayfa açar, bölüme kaydırmaz", () => {
+  const menu = page("/").match(/<nav[^>]*id="menu".*?<\/nav>/s)[0];
+  assert.ok(!menu.includes("#"));
+});
+
+test("tema ve giriş görseli ilk çizimden önce belli", () => {
+  const head = page("/").match(/<head>.*<\/head>/s)[0];
+  assert.ok(head.includes('<meta name="color-scheme" content="light dark"'));
+  assert.ok(head.indexOf('localStorage.getItem("theme")') > 0);
+  const preloads = head.match(/<link rel="preload"[^>]*as="image"[^>]*>/g) ?? [];
+  for (const scheme of ["light", "dark"])
+    assert.equal(preloads.filter((link) => link.includes(`prefers-color-scheme: ${scheme}`)).length, 2, scheme);
 });
 
 test("iletişim bağlantısı yalnızca gerçek e-postayla üretilir", () => {
@@ -72,12 +89,15 @@ test("yasal metinlerdeki bağlantılar", () => {
   for (const path of ["/privacy/", "/cookies/", "/company-information/"])
     assert.equal(main(path).includes(`href="mailto:${email}"`), !email.startsWith("["), path);
 });
-test("site çerez ve yerel depolama kullanmaz", () => {
+test("site çerez kullanmaz, yerel depolamada yalnızca tema seçimini tutar", () => {
   const scripts = readdirSync("out/_next/static", { recursive: true }).filter((file) => file.endsWith(".js"));
   assert.ok(scripts.length);
   const sources = [...pages.map(page), ...scripts.map((file) => readFileSync(join("out/_next/static", file), "utf8"))];
   for (const source of sources)
-    assert.ok(!/document\.cookie|localStorage|sessionStorage|googletagmanager|google-analytics/.test(source));
+  {
+    assert.ok(!/document\.cookie|sessionStorage|googletagmanager|google-analytics/.test(source));
+    for (const [, call] of source.matchAll(/localStorage\.?(.{0,24})/gs)) assert.match(call, /^(getItem\(\\*"theme|removeItem\(|setItem\()/);
+  }
 });
 
 test("yayın kilidi eksik şirket ve yasal bilgide durur", (t) => {
