@@ -11,6 +11,10 @@ Belgelerin dizini. Her belge burada bir kez listelenir; belgeler birbirine göre
 - [Site planı](plan/site-plani.md): amaç, kitle, sayfa haritası, bölümler ve kararlar.
 - [Uygulama planı](plan/uygulama-plani.md): site planını kodlama görevleri.
 
+## Taslaklar (`mockups/`)
+
+- [Ana sayfa taslakları](mockups/README.md): üç yön, öneri ve dayandığı araştırma.
+
 ## Marka (`brand/`)
 
 - [Marka rehberi](brand/brand-guidelines.md): logo, renk, tipografi.

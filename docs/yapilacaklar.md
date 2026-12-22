@@ -2,6 +2,7 @@
 
 ## Açık kararlar
 
+- [ ] Ana sayfa yönü: üç taslaktan biri seçilecek ([Taslaklar](mockups/README.md)). Öneri: Taslak A.
 - [ ] Repo görünürlüğü: GitHub Pages özel (private) repoda ücretli plan ister; org planı kontrol edilecek.
 
 ## Yayın öncesi
