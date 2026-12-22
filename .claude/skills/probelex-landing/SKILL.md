@@ -21,7 +21,8 @@ Kaynaklar (önce bunları oku):
 - Koyu bölüm: zemin Mürekkep, metin beyaz, ikincil `#A9B1BC`, vurgu `#EE6A54`, çizgi `#2A3A50`.
 - Tipografi: Lora 600 başlık (500/italik alıntı ve hukuk metni), Outfit 400 gövde / 600 düğme ve arayüz,
   JetBrains Mono 500 yalnız veri (dosya no, kod). Ölçek: H1 56/60, H2 36/44, H3 24/32, gövde 17/28, küçük 14/22.
-- Köşe 6 px (`rounded-brand`). Degrade, cam efekti, emoji, sol kenar çizgili kart yok.
+- Köşe 6 px (`rounded-brand`). Degrade, emoji, sol kenar çizgili kart yok. Cam efekti yalnızca üst menünün
+  aydınger zemininde (`--vellum`); kartta ve bölümde kullanılmaz.
 - Logo: tek renk (Mürekkep ya da beyaz), en az 18 px yükseklik; işaret en az 16 px. Eğme, kontur, gölge yok.
   Bileşen: `components/logo.tsx`.
 - Kontrast: metin en az 4.5:1. Dokunma hedefi en az 44 px. `prefers-reduced-motion` desteklenir.

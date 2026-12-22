@@ -13,7 +13,7 @@ Belgelerin dizini. Her belge burada bir kez listelenir; belgeler birbirine göre
 
 ## Taslaklar (`mockups/`)
 
-- [Ana sayfa taslakları](mockups/README.md): üç yön, öneri ve dayandığı araştırma.
+- [Ana sayfa taslakları](mockups/README.md): dört taslak, seçilen yön ve dayandığı araştırma.
 
 ## Marka (`brand/`)
 

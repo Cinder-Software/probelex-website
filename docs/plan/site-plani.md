@@ -24,6 +24,7 @@ Kaçınılacaklar:
 | --- | --- | --- |
 | `/` | Ana sayfa | Şirketi ve Docura'yı bir bakışta anlatmak |
 | `/about` | Hakkımızda | Ne yaptığımızı ve nasıl çalıştığımızı anlatmak |
+| `/products` | Ürünler | Ürünleri tanıtmak ve ürünün kendi sitesine göndermek |
 | `/contact` | İletişim | E-posta, telefon ve adres vermek |
 | `/privacy` | KVKK Aydınlatma Metni | KVKK m. 10 bilgilendirmesi |
 | `/cookies` | Çerez Politikası | Çerez kullanılmadığını açıklamak |
@@ -31,27 +32,30 @@ Kaçınılacaklar:
 | `/company-information` | Şirket Bilgileri | TTK m. 39 kapsamındaki bilgiler |
 | 404 | Sayfa bulunamadı | Ana sayfaya döndürmek |
 
-Ayrı ürün sayfası yok; ikinci ürün gelince `/products` açılır. Kariyer sayfası yok.
+Ürün başına ayrı sayfa yok; ürünler `/products` sayfasında toplanır. Kariyer sayfası yok.
 
 ## Bölümler
 
 Ortak:
 
-- Üst menü: logo, Ürünler (`/#products`), Hakkımızda, İletişim.
+- Üst menü: logo, Hakkımızda, Ürünler ve "Bize Yazın" düğmesi (`/contact`). Hepsi sayfa açar; üst menüye bölüme kaydıran
+  bağlantı konmaz. Hep görünür; aşağı kayarken küçülür. Dar ekranda bağlantılar "Menü" düğmesinden açılır.
 - Alt bilgi (koyu zemin): logo; Şirket, Yasal ve İletişim sütunları; ticaret unvanı, MERSİS ve çerez notu.
 
 Ana sayfa:
 
-1. Giriş: "Titiz işler için yazılım". "Titiz" sözcüğünün altı kırmızı kalemle çizilir. Alt satır: "Probelex, hata payı
-   düşük işler için yazılım geliştirir." Yanda, üç cümlesi kırmızı kalemle düzeltilen kâğıt.
-2. Neden (koyu zemin): "Küçük hatanın büyük sonucu olur." ve daire içine alınmış üç örnek.
-3. Nasıl çalışıyoruz: üç ilke, her birinin yanında küçük bir örnek.
-4. Kabartma görseli: "Adımızı, titizlikle yaptığımız işe basarız."
-5. Docura (`#products`): bir cümle, kurgu verili takvim ekranı, ürün sitesine bağlantı.
-6. Kapanış (koyu zemin): "Son söz sizde." ve iletişim bağlantısı.
+1. Giriş: kabartma görselinin üstünde "Titiz işler için yazılım", bir cümle ve "Şirketi Tanıyın" düğmesi.
+2. Hakkımızda (`#company`): ne yaptığımız ve Hakkımızda sayfasına bağlantı.
+3. Ürünler (`#products`): Docura için bir cümle, kurgu verili takvim ekranı, Ürünler sayfasına bağlantı.
+4. Yaklaşımımız (`#approach`): üç ilke.
+5. Kapanış: "Birlikte çalışalım" ve iletişim düğmesi.
+
+Şirket bilgileri ana sayfada yer almaz; Hakkımızda sayfası `/company-information` sayfasına bağlantı verir.
 
 Hakkımızda: ne yapıyoruz; nasıl çalışıyoruz (son söz kullanıcıda, veri titizlikle korunur); kırmızı kalemle düzeltilmiş
 kâğıt; Şirket Bilgileri bağlantısı.
+
+Ürünler: Docura için bir cümle, takvim ekranı ve ürün sitesine giden düğme. Docura'nın sitesi tekrar edilmez.
 
 İletişim: e-posta, telefon ve adres. Form yok.
 
@@ -66,10 +70,10 @@ Yasal sayfalar: tek metin düzeni, güncelleme tarihi, bölüm başlıkları. Me
 
 ## Görsel yön
 
-- Beyaz zemin, büyük Lora başlık; tek akılda kalan öğe kırmızı kalem izidir. Çizim bir kez oynar,
-  `prefers-reduced-motion` açıksa hareketsiz görünür.
-- Marka rehberine eklenecek istisnalar: girişte büyük başlık boyutu (masaüstü 92/104, telefon 46/54), Kırmızı kalem
-  renginin kalem izi olarak kullanımı, ana sayfa görselinde işaretin kabartma ve gölgeli olması.
+- Ana sayfa: kabartma görseli, Lora başlıklar, solda bölüm adı ve sağda içerik. Taslak D
+  ([Ana sayfa taslakları](../mockups/README.md)).
+- Kırmızı kalem izi Hakkımızda ve İletişim sayfalarında, kırmızı çizgi üst menüde kullanılır.
+- Ölçü ve hareket istisnaları [marka rehberindedir](../brand/brand-guidelines.md).
 - fal.ai yalnızca kabartma görseli ve gerekirse paylaşım görseli için kullanılır. Üretimden önce maliyet onayı alınır,
   adaylar arasından kullanıcı seçer.
 
@@ -103,3 +107,13 @@ Değerlendirilen yönler:
 - 2026-12-21: Ana adres probelex.com; probelex.com.tr ona yönlenir. İki alan adı da henüz kaydedilmedi.
 - 2026-12-21: Sayfa haritası ve bölümler onaylandı.
 - 2026-12-22: Ana sayfa zenginleştirildi, ürün geri çekildi: Docura tek kısa bölümde anlatılır. Kurgu dilekçe kalktı.
+- 2026-12-22: Ana sayfa Taslak D'ye göre yenilendi: C'nin girişi ve üst menüsü, A'nın sayfa düzeni. Üst menü gizlenmez,
+  küçülür.
+- 2026-12-22: Açık ve koyu tema sistem ayarını izler. Siteye girişte kısa bir perde, sayfalar arasında geçiş oynar.
+- 2026-12-22: `/products` ikinci ürün beklenmeden açıldı.
+- 2026-12-22: Üst menüdeki her bağlantı sayfa açar. Kullanıcı menüden yeni sayfa bekler
+  ([NN/g](https://www.nngroup.com/articles/in-page-links/)).
+- 2026-12-22: Tema, sağ alttaki sayfa köşesinden değiştirilir; sistemden farklı seçim `localStorage`'da tutulur ve Çerez
+  Politikası'nda yazar. Koyu tema lacivert kaldı, tonların arası açıldı (Taslak E ve F).
+- 2026-12-22: Üst menüye aydınger zemin, girişteki kabartmaya fareyi izleyen ışık eklendi. Cam kart ve Liquid Glass
+  kullanılmaz: düz zeminde fark edilmez ve kâğıt diliyle çelişir.

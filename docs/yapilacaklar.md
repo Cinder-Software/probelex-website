@@ -2,7 +2,6 @@
 
 ## Açık kararlar
 
-- [ ] Ana sayfa yönü: üç taslaktan biri seçilecek ([Taslaklar](mockups/README.md)). Öneri: Taslak A.
 - [ ] Repo görünürlüğü: GitHub Pages özel (private) repoda ücretli plan ister; org planı kontrol edilecek.
 
 ## Yayın öncesi
@@ -14,6 +13,7 @@
 - [ ] İki alan adını kaydet: probelex.com ve probelex.com.tr (2026-12-21'de ikisi de kayıtlı değildi).
 - [ ] [Yasal metinler](legal/yasal-metinler-taslak.md): avukat onayı ve belgenin başındaki 8 sorunun yanıtı. Yönetici
   adları yayımlanacaksa `CLAUDE.md`'deki "gerçek kişi adı girmez" kuralına bu sayfa için istisna eklenir.
+- [ ] Çerez Politikası'ndaki tema seçimi cümlesi (yerel depolama, 2026-12-22): avukat onayı.
 - [ ] Search Console doğrulaması.
 
 ## Yer tutucular
