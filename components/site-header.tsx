@@ -31,7 +31,7 @@ export function SiteHeader() {
   const [small, setSmall] = useState(false);
   const [open, setOpen] = useState(false);
 
-  // Aşağı kayınca küçülür, birkaç piksel yukarı kayınca eski boyuna döner.
+  // Geniş ekranda aşağı kayınca küçülür, birkaç piksel yukarı kayınca eski boyuna döner. Telefonda boyu sabittir.
   useEffect(() => {
     let last = window.scrollY;
     const update = () => {
@@ -85,17 +85,17 @@ export function SiteHeader() {
         {site.skipLink}
       </a>
       {/* Dış kutunun yüksekliği sabittir; çubuk küçülünce sayfa kaymaz. */}
-      <header ref={header} className="site-header pointer-events-none sticky top-0 z-5 h-17 min-[860px]:h-20">
+      <header ref={header} className="pointer-events-none sticky top-0 z-5 h-17 min-[860px]:h-20">
         <div
           data-solid={solid || undefined}
           data-small={small || undefined}
           className="header-bar group pointer-events-auto relative"
         >
-          <div className="shell flex min-h-17 items-center gap-9 duration-250 ease-in-out group-data-small:min-h-14 motion-safe:transition-[min-height] min-[860px]:min-h-20 min-[860px]:group-data-small:min-h-15">
+          <div className="shell flex min-h-17 items-center gap-9 duration-250 ease-in-out motion-safe:transition-[min-height] min-[860px]:min-h-20 min-[860px]:group-data-small:min-h-15">
             <Link href="/" className="mr-auto flex min-h-11 items-center">
               <Logo
                 label={site.logoLabel}
-                className="h-6.5 w-auto duration-250 ease-in-out group-data-small:h-5.5 motion-safe:transition-[height]"
+                className="h-6.5 w-auto duration-250 ease-in-out min-[860px]:group-data-small:h-5.5 motion-safe:transition-[height]"
               />
             </Link>
             <nav

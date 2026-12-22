@@ -9,6 +9,7 @@ const MIN_THUMB = 40;
 export function AutoHideScrollbar() {
   const track = useRef<HTMLDivElement>(null);
   useEffect(() => {
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
     const root = document.documentElement;
     const bar = track.current!;
     const thumb = bar.firstElementChild as HTMLElement;

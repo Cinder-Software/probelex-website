@@ -118,5 +118,7 @@ Değerlendirilen yönler:
   Politikası'nda yazar. Koyu tema lacivert kaldı, tonların arası açıldı (Taslak E ve F).
 - 2026-12-22: Üst menüye aydınger zemin, girişteki kabartmaya fareyi izleyen ışık eklendi. Cam kart ve Liquid Glass
   kullanılmaz: düz zeminde fark edilmez ve kâğıt diliyle çelişir.
+- 2026-12-22: Telefonda akıcılık için üst menü sabit boyda ve düz zeminli, tema köşesi yalnızca dokunmalıdır. Sayfa
+  geçişinde iki sayfa artık üst üste binmez.
 - 2026-12-22: Şirket bilgileri unvan, merkez, sicil no, e-posta ve telefonla sınırlandı. Sermaye, yönetici adları ve yer
   sağlayıcı şirketin kararıyla çıktı; TTK m. 39/2 ve 5651 yönetmeliği m. 5 açısından avukata soruldu (9. soru).

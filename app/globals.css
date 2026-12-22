@@ -19,7 +19,8 @@
   --vellum-blur: blur(14px) saturate(1.5);
   --scrollbar: light-dark(#7b8594, #6f86a5);
 }
-@media (prefers-reduced-transparency: reduce) {
+/* Telefonda bulanıklık her kaydırma karesinde yeniden hesaplanır ve kaydırmayı ağırlaştırır; zemin orada düzdür. */
+@media (width < 860px), (prefers-reduced-transparency: reduce) {
   :root {
     --vellum: var(--surface);
     --vellum-blur: none;
@@ -201,6 +202,22 @@ body {
   .corrections p:nth-of-type(3) { --pen-delay: 2.8s; }
   .corrections ins {
     animation-delay: calc(var(--pen-delay) + 0.4s);
+  }
+}
+/* Telefonda maske, gölgeli kâğıdı her karede yeniden çizdirir; orada iz kısa sürede solarak belirir. */
+@media (prefers-reduced-motion: no-preference) and (width < 860px) {
+  .corrections del svg,
+  .corrections ins {
+    animation: fade-in 250ms var(--ease-out) var(--pen-delay, 0.3s) backwards;
+  }
+  .corrections p:nth-of-type(1) { --pen-delay: 0.4s; }
+  .corrections p:nth-of-type(2) { --pen-delay: 0.7s; }
+  .corrections p:nth-of-type(3) { --pen-delay: 1s; }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
   }
 }
 
@@ -497,7 +514,7 @@ button {
   width: 3rem;
   height: 3rem;
   cursor: grab;
-  touch-action: none;
+  touch-action: manipulation;
   filter: drop-shadow(-2px -2px 5px rgb(0 0 0 / 0.22));
 }
 .theme-corner::before,
@@ -586,44 +603,7 @@ html[data-peel]::view-transition-new(theme-flap) {
   transform-origin: 100% 100%;
 }
 
-/* Sayfa geçişi: eski sayfa solarak yükselir, yenisi alttan yerleşir; üst menü yerinde ve üstte kalır. */
+/* Çevirme sürerken dokunma sayfaya ulaşır. */
 ::view-transition {
   pointer-events: none;
-}
-::view-transition-old(.page) {
-  animation: page-out var(--duration-enter) var(--ease-out) both;
-}
-::view-transition-new(.page) {
-  animation: page-in var(--duration-move) var(--ease-out) 80ms both;
-}
-/* Ad yalnızca geçiş sürerken verilir: adı olan öğenin içindeki aydınger, arkasındaki sayfayı bulanık gösteremez. */
-html:active-view-transition:not([data-peel]) .site-header {
-  view-transition-name: site-header;
-}
-::view-transition-group(site-header) {
-  z-index: 1;
-  animation-duration: var(--duration-enter);
-}
-
-@keyframes page-out {
-  to {
-    opacity: 0;
-    translate: 0 -12px;
-  }
-}
-
-@keyframes page-in {
-  from {
-    opacity: 0;
-    translate: 0 28px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  ::view-transition-group(*),
-  ::view-transition-image-pair(*),
-  ::view-transition-old(*),
-  ::view-transition-new(*) {
-    animation: none !important;
-  }
 }

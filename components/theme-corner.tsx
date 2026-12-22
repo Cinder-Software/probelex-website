@@ -24,7 +24,8 @@ async function openPeel(from: Theme, to: Theme, start: number) {
   flap.dataset.theme = from;
   flap.append(document.createElement("i"), document.createElement("b"));
 
-  await loadHeroImage(to);
+  // Yavaş ağda görsel beklenirken dokunuş karşılıksız kalmaz.
+  await Promise.race([loadHeroImage(to), new Promise((done) => window.setTimeout(done, 300))]);
   root.dataset.peel = "";
   const transition = document.startViewTransition(() => {
     flushSync(() => chooseTheme(to));
@@ -76,9 +77,12 @@ async function openPeel(from: Theme, to: Theme, start: number) {
     set,
     size: () => size,
     async finish(keep: boolean) {
-      await run(keep ? full : start, keep ? 750 : 300);
-      if (!keep) flushSync(() => chooseTheme(from));
-      await close();
+      try {
+        await run(keep ? full : start, keep ? 750 : 300);
+        if (!keep) flushSync(() => chooseTheme(from));
+      } finally {
+        await close();
+      }
     },
   };
 }
@@ -110,11 +114,15 @@ export function ThemeCorner() {
     const onClick = async () => {
       if (busy || dragged) return;
       if (still()) return chooseTheme(other());
-      await (await open())?.finish(true);
-      busy = false;
+      try {
+        await (await open())?.finish(true);
+      } finally {
+        busy = false;
+      }
     };
     const onDown = (event: PointerEvent) => {
-      if (busy || event.button || !event.isPrimary) return;
+      // Parmakla sürükleme sayfayı kaydırır; köşe telefonda yalnızca dokununca çevrilir.
+      if (busy || event.button || event.pointerType !== "mouse") return;
       press = { x: event.clientX, y: event.clientY };
       dragged = false;
     };
@@ -133,9 +141,12 @@ export function ThemeCorner() {
       press = null;
       if (!peeling) return;
       window.setTimeout(() => (dragged = false), 50); // Sürüklemenin ardından gelen tıklama sayılmaz.
-      const peel = await peeling;
-      await peel?.finish(event.type === "pointerup" && peel.size() > Math.min(window.innerWidth, window.innerHeight) * 0.3);
-      busy = false;
+      try {
+        const peel = await peeling;
+        await peel?.finish(event.type === "pointerup" && peel.size() > Math.min(window.innerWidth, window.innerHeight) * 0.3);
+      } finally {
+        busy = false;
+      }
     };
 
     corner.addEventListener("click", onClick);

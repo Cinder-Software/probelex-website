@@ -51,7 +51,7 @@ export default function Contact() {
                   <Icon />
                   {label}
                 </dt>
-                <dd className="mt-2 max-w-[24em] font-serif text-h3 font-medium wrap-anywhere">{value}</dd>
+                <dd className="mt-2 max-w-[24em] font-serif text-h3 font-medium wrap-anywhere max-sm:text-xl">{value}</dd>
               </div>
             ))}
           </dl>

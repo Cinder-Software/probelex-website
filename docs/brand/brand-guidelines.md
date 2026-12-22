@@ -106,11 +106,12 @@ Sitede kullanılanlar:
 - Giriş 200 ms, çıkış 160 ms (%20 kısa).
 - Siteye giriş: tema zemininde işaret belirir, imleci bir kez yanıp söner, perde yukarı açılır; yaklaşık 900 ms. Yalnızca
   tam sayfa yüklemesinde oynar (`components/entry-curtain.tsx`).
-- Sayfa geçişi: eski sayfa 200 ms'de solarak yükselir, yenisi 400 ms'de alttan yerleşir. Üst menü yerinde kalır.
+- Sayfa geçişi: eski sayfa hemen kalkar, yenisi 200 ms'de 12 px alttan yerleşir. İki sayfa üst üste görünmez, üst menü
+  yerinde kalır (`components/page-transition.tsx`).
 - Basılan bağlantı ve düğme 0,97'ye küçülür.
-- Üst menü aşağı kayarken 80 px'ten 60 px'e (telefonda 68'den 56'ya) küçülür, yukarı kayarken büyür; 250 ms.
-- Kayınca üst menünün zemini aydınger olur: %80 opak tema zemini, arkası 14 px bulanık. Telefon menüsü de aynıdır.
-  Saydamlığı azaltma ayarında düz renge döner. Başka yerde cam efekti kullanılmaz.
+- Üst menü geniş ekranda aşağı kayarken 80 px'ten 60 px'e küçülür, yukarı kayarken büyür; 250 ms. Telefonda 68 px'te sabittir.
+- Kayınca üst menünün zemini aydınger olur: %80 opak tema zemini, arkası 14 px bulanık.
+  Telefonda kaydırma akıcı kalsın diye, saydamlığı azaltma ayarında da düz renktir. Başka yerde cam efekti kullanılmaz.
 - Menü çizgisi üstüne gelinen bağlantıya kayar, sonra bulunulan sayfaya döner; 250 ms.
 - Telefon menüsü 0,95 ölçekten başlar, onu açan düğmeden çıkar ve ona döner.
 - Ana sayfa girişinde kabartma görseli 900 ms'de yerine oturur, metin 80 ms arayla yükselir. Opaklık
@@ -119,10 +120,11 @@ Sitede kullanılanlar:
   Giriş görseli değişirse işaretin görseldeki yeri yeniden ölçülür (`components/hero-light.tsx`).
 - Bölüm ayracı soldan sağa çizilir (600 ms), satırlar 30 ms arayla yerleşir. Docura görseli alttan yükselir (600 ms),
   üstüne gelince %2 büyür.
-- Kalem izi maskeyle soldan sağa açılır.
+- Kalem izi maskeyle soldan sağa açılır; telefonda 250 ms'de solarak belirir.
 - Kopyalama düğmesinde simgeler bulanıklaşarak yer değiştirir, başarı bir kez nabız atar.
 - Tema köşesi: 48 px kıvrık sayfa köşesi, üstüne gelince 72 px. Sürükleyince altından öbür tema görünür; kısa kenarın
-  %30'unu geçince bırakılırsa ya da tıklanırsa sayfa 750 ms'de döner. Hareket kapalıysa tema anında değişir
+  %30'unu geçince bırakılırsa ya da tıklanırsa sayfa 750 ms'de döner. Sürükleme yalnızca
+  fareyledir; telefonda köşeye dokunulur, köşeden başlayan kaydırma sayfayı kaydırır. Hareket kapalıysa tema anında değişir
   (`components/theme-corner.tsx`).
 - Sayfa kaydırma çubuğu içeriğin üstünde durur, yer kaplamaz ve kullanılmayınca gizlenir. Yatay kayan tabloda hep görünür.
 
