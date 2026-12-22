@@ -6,7 +6,7 @@ import { currentTheme, subscribeTheme } from "@/lib/theme";
 
 // Geniş giriş görselinin (app/stamp-wide.webp) ölçüsü ve işaretin içindeki yeri; görsel değişirse yeniden ölçülür.
 const IMAGE = [1940, 960];
-const MARK = [1.5107, 0, 0, 1.5045, 1001.5, 184.5] as const;
+const MARK = [1.51, 0, 0, 1.51, 1282.675, 177.96] as const;
 
 const VERTEX = `attribute vec2 corner; void main() { gl_Position = vec4(corner, 0., 1.); }`;
 

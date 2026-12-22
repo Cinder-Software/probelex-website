@@ -95,7 +95,7 @@ export function SiteHeader() {
             <Link href="/" className="mr-auto flex min-h-11 items-center">
               <Logo
                 label={site.logoLabel}
-                className="h-6.5 w-auto duration-250 ease-in-out min-[860px]:group-data-small:h-5.5 motion-safe:transition-[height]"
+                className="h-8.5 w-auto duration-250 ease-in-out min-[860px]:group-data-small:h-7 motion-safe:transition-[height]"
               />
             </Link>
             <nav

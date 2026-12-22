@@ -1,14 +1,15 @@
 # Marka rehberi
 
-Kaynak: claude.ai'daki "Probelex logo taslakları" tasarım tuvali, Marka panosu (2026-12-21). Kod karşılıkları:
+Kod karşılıkları (işaret 2026-12-22'de yenilendi):
 logo `components/logo.tsx`, favicon `app/icon.svg` ve `app/favicon.ico`, iOS ikonu `app/apple-icon.png`, token'lar
-`app/globals.css`. Logo dosyaları (logo kit v4, SVG ve PNG): `public/brand/`.
+`app/globals.css`. Logo dosyaları (logo kit v7, SVG ve PNG): `public/brand/`.
 
 ## Logo
 
-- Logo: işaret + "probelex" yazısı (Outfit'ten çizildi). İşaret tek başına favicon ve küçük alanlarda kullanılır.
+- Logo: işaret + "Probelex" yazısı (Outfit'ten çizildi). İşaret, P harfi ve köşeli virgüldür; tek başına favicon ve
+  küçük alanlarda kullanılır.
 - Tek renk: Mürekkep ya da beyaz. Eğme, esnetme, kontur, gölge yok.
-- İmleç (işaretteki alt çizgi) işaretten ayrılmaz; aradaki boşluk değişmez.
+- Virgül P'den ayrılmaz ve tek başına kullanılmaz; aradaki boşluk değişmez, sağ kenarı P'nin kafasıyla hizalıdır.
 - Boşluk: her yönde işaret yüksekliğinin 0,3 katı.
 - Favicon ve iOS ikonu: Mürekkep zeminde beyaz işaret. Zemini olduğu için açık ve koyu sekmede okunur; temaya göre renk
   değiştirmez.
@@ -24,7 +25,7 @@ Açık tema (oran beyaza göre kontrast):
 | Ad | Kod | Token | Kontrast | Kullanım |
 | --- | --- | --- | --- | --- |
 | Mürekkep | `#0E1A2B` | `content`, `ink` | 17.48:1 | metin, logo, düğme (`content`); alt bilgi zemini (`ink`) |
-| Kırmızı kalem | `#C8402B` | `red-pen` | 4.97:1 | tek vurgu: imleç, metin içi bağlantı |
+| Kırmızı kalem | `#C8402B` | `red-pen` | 4.97:1 | tek vurgu: menü çizgisi, metin içi bağlantı |
 | Kurşun | `#5B6573` | `lead` | 5.91:1 | ikincil metin, alan kenarı |
 | Çizgi | `#E6E8EB` | `line` | — | ayraç, kutu kenarı |
 | Sis | `#F4F5F7` | `fog` | — | yüzey; sayfa zemini beyaz (`surface`) |
@@ -84,7 +85,7 @@ istisna adı ekran okuyucuya yazılan kopyalama düğmesidir.
 - Ara başlık ölçüleri: ana sayfada bölüm adı 30/38 (`text-h2-sm`), kapanış başlığı 48/56 (telefon 34/40,
   `text-statement`). Hakkımızda bölümündeki tanıtım cümlesi Lora 500, 36/44 (telefon 30/38).
 - Kâğıt `#E9E9E9` (`paper`, koyu temada `#0B1725`): yalnızca kabartma görselinin zemini.
-- Menü çizgisi: logodaki imleçten gelen 3 px Kırmızı kalem çizgisi, menüde bulunulan sayfayı işaretler.
+- Menü çizgisi: 3 px Kırmızı kalem çizgisi, menüde bulunulan sayfayı işaretler.
 - Kalem izi: Kırmızı kalem, bir sözcüğün altını ya da üstünü çizen veya onu daire içine alan el çizimi iz olarak
   kullanılabilir (`components/pen-mark.tsx`). İz süstür; ekran okuyucudan
   gizlenir.
@@ -104,7 +105,7 @@ Sitede kullanılanlar:
 
 - Giriş `ease-out`, yer değiştirme `ease-in-out`. Sekme (bounce) yok.
 - Giriş 200 ms, çıkış 160 ms (%20 kısa).
-- Siteye giriş: tema zemininde işaret belirir, imleci bir kez yanıp söner, perde yukarı açılır; yaklaşık 900 ms. Yalnızca
+- Siteye giriş: tema zemininde işaret belirir, virgülü bir kez yanıp söner, perde yukarı açılır; yaklaşık 900 ms. Yalnızca
   tam sayfa yüklemesinde oynar (`components/entry-curtain.tsx`).
 - Sayfa geçişi: eski sayfa hemen kalkar, yenisi 200 ms'de 12 px alttan yerleşir. İki sayfa üst üste görünmez, üst menü
   yerinde kalır (`components/page-transition.tsx`).

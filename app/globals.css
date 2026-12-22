@@ -453,7 +453,7 @@ button {
   }
 }
 
-/* Siteye giriş: işaret belirir, imleci bir kez yanıp söner, perde yukarı açılır. Betiksiz de açılır.
+/* Siteye giriş: işaret belirir, virgülü bir kez yanıp söner, perde yukarı açılır. Betiksiz de açılır.
    Perde durduğu sürece ana sayfa girişinin hareketi onu bekler (components/entry-curtain.tsx). */
 .entry {
   display: none;
