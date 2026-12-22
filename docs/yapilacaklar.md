@@ -18,6 +18,9 @@
 
 ## Yer tutucular
 
+2026-12-22: Alanlara önizleme için örnek değer yazıldı ("Örnek Yazılım Anonim Şirketi", `example.com`). Önizleme yalnızca
+GitHub adresinde ve arama motorlarına kapalı yayınlanır; `SITE_URL` gerçek alan adı olunca yayın kilidi bu değerlerde durur.
+
 Sitede şu an yer tutucu görünen bilgiler. `npm run check:publish` eksikleri listeler ve tamamlanmadan yayını durdurur.
 
 `content/tr/company.json`:

@@ -15,6 +15,7 @@ for (const path of pages) {
     const html = page(path);
     assert.match(html, /<html lang="tr"/);
     assert.equal(html.match(/<h1[ >]/g)?.length, 1);
+    assert.equal(/name="robots" content="noindex/.test(html), siteUrl.includes(".github.io")); // önizleme aranmaz
     assert.ok(html.includes(`<link rel="canonical" href="${siteUrl}${path}"`));
     assert.ok(html.includes(`property="og:image" content="${siteUrl}/brand/og.png"`));
     assert.ok(html.match(/<title>([^<]*)/)[1].length <= 60);
@@ -110,12 +111,15 @@ test("yayın kilidi eksik şirket ve yasal bilgide durur", (t) => {
   const dir = mkdtempSync(join(tmpdir(), "check-publish-"));
   t.after(() => rmSync(dir, { recursive: true }));
   mkdirSync(join(dir, "content/tr"), { recursive: true });
-  const check = (company, legal) => {
+  const check = (company, legal, siteUrl = "") => {
     writeFileSync(join(dir, "content/tr/company.json"), JSON.stringify(company));
     writeFileSync(join(dir, "content/tr/legal.json"), JSON.stringify(legal));
-    return spawnSync(process.execPath, [resolve("scripts/check-publish.mjs")], { cwd: dir, encoding: "utf8" });
+    return spawnSync(process.execPath, [resolve("scripts/check-publish.mjs")], { cwd: dir, encoding: "utf8", env: { ...process.env, NEXT_PUBLIC_SITE_URL: siteUrl } });
   };
-  assert.equal(check({ email: "a@example.com", docuraUrl: "https://example.com" }, { terms: {} }).status, 0);
+  assert.equal(check({ email: "a@probelex.test", docuraUrl: "https://docura.test" }, { terms: {} }).status, 0);
+  const sample = { email: "ornek@example.com" };
+  assert.match(check(sample, { terms: {} }, "https://probelex.com").stderr, /company\.json: email/);
+  assert.equal(check(sample, { terms: {} }, "https://cinder-software.github.io/probelex-website").status, 0);
   assert.match(check({ docuraUrl: "https://docura.com.tr" }, { terms: {} }).stderr, /company\.json: docuraUrl/);
   const blank = check({ email: " " }, { terms: {} });
   assert.equal(blank.status, 1);

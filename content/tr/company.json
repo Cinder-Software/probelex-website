@@ -1,8 +1,8 @@
 {
-  "legalName": "[DOLDURULACAK]",
-  "address": "[DOLDURULACAK]",
-  "tradeRegistry": "[DOLDURULACAK]",
-  "email": "[DOLDURULACAK]",
-  "phone": "[DOLDURULACAK]",
-  "docuraUrl": "https://docura.com.tr"
+  "legalName": "Örnek Yazılım Anonim Şirketi",
+  "address": "Örnek Mahallesi, Örnek Sokak No: 1, İstanbul",
+  "tradeRegistry": "Örnek Ticaret Sicili Müdürlüğü, 000000",
+  "email": "ornek@example.com",
+  "phone": "+90 000 000 00 00",
+  "docuraUrl": "https://example.com"
 }

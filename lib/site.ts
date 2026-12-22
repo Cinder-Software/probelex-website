@@ -5,6 +5,9 @@ import site from "@/content/tr/site.json";
 // Yayın iş akışı tanımsız değişkeni boş metin olarak verir; bu yüzden ?? değil ||.
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://probelex.com";
 
+// GitHub adresi yalnızca önizlemedir; arama motorlarına kapalıdır ve örnek bilgiyle yayınlanabilir.
+export const isPreview = SITE_URL.includes(".github.io");
+
 export const company: Record<keyof typeof companyData, string> = companyData;
 
 export { site };

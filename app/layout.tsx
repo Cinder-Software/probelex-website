@@ -6,7 +6,7 @@ import { HeroImageCache } from "@/components/hero-image-cache";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { ThemeCorner } from "@/components/theme-corner";
-import { SITE_URL, pageMetadata, site } from "@/lib/site";
+import { SITE_URL, isPreview, pageMetadata, site } from "@/lib/site";
 import { themeScript } from "@/lib/theme";
 import "./globals.css";
 
@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: site.title, template: `%s | ${site.name}` },
   twitter: { card: "summary_large_image" },
+  robots: isPreview ? { index: false, follow: false } : undefined,
 };
 
 // Tarayıcı, stil dosyası gelmeden önceki boş ekranı da doğru renkte çizer.
